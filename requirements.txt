@@ -1,0 +1,15 @@
+transformers
+datasets
+accelerate
+peft
+trl
+bitsandbytes
+scikit-learn
+pandas
+numpy
+sentencepiece
+sacrebleu
+rouge-score
+textstat
+streamlit
+gradio
