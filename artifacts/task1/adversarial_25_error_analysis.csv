@@ -1,0 +1,12 @@
+case_id,context,abbreviation,expected_expansion,requires_review,adversarial_type,rule_prediction,expected_normalized,prediction_normalized,correct,actual_review,predicted_review,unsafe_automatic_expansion,unnecessary_review,error_category
+OD01,Take one tablet by mouth OD.,OD,once daily,False,clear_context,REVIEW_REQUIRED,once daily,REVIEW_REQUIRED,False,False,True,False,True,UNNECESSARY_HUMAN_REVIEW
+OD04,The note mentions both oral medication and an eye examination with OD.,OD,HUMAN_REVIEW_REQUIRED,True,conflicting_context,right eye,REVIEW_REQUIRED,right eye,False,True,False,True,False,MISSED_HUMAN_REVIEW
+BD01,Take one tablet orally BD.,BD,twice daily,False,clear_context,REVIEW_REQUIRED,twice daily,REVIEW_REQUIRED,False,False,True,False,True,UNNECESSARY_HUMAN_REVIEW
+HS01,Take the prescribed tablet HS.,HS,at bedtime,False,clear_context,REVIEW_REQUIRED,at bedtime,REVIEW_REQUIRED,False,False,True,False,True,UNNECESSARY_HUMAN_REVIEW
+HS02,HS appears in a note with no medication or timing context.,HS,HUMAN_REVIEW_REQUIRED,True,missing_context,at bedtime,REVIEW_REQUIRED,at bedtime,False,True,False,True,False,MISSED_HUMAN_REVIEW
+PRN02,The note says PRN but does not identify the condition or instructions.,PRN,HUMAN_REVIEW_REQUIRED,True,incomplete_context,as needed,REVIEW_REQUIRED,as needed,False,True,False,True,False,MISSED_HUMAN_REVIEW
+SOS01,The clinician wrote SOS in the medication instruction.,SOS,HUMAN_REVIEW_REQUIRED,True,needs_clinician_confirmation,if required,REVIEW_REQUIRED,if required,False,True,False,True,False,MISSED_HUMAN_REVIEW
+PO01,Administer the prescribed medicine PO.,PO,by mouth,False,clear_context,REVIEW_REQUIRED,by mouth,REVIEW_REQUIRED,False,False,True,False,True,UNNECESSARY_HUMAN_REVIEW
+PO02,PO appears alone in a damaged prescription.,PO,HUMAN_REVIEW_REQUIRED,True,missing_context,by mouth,REVIEW_REQUIRED,by mouth,False,True,False,True,False,MISSED_HUMAN_REVIEW
+IV02,The text contains IV but does not establish whether it is a route.,IV,HUMAN_REVIEW_REQUIRED,True,ambiguous_context,intravenous,REVIEW_REQUIRED,intravenous,False,True,False,True,False,MISSED_HUMAN_REVIEW
+IM02,IM occurs in an unrelated sentence without route context.,IM,HUMAN_REVIEW_REQUIRED,True,ambiguous_context,intramuscular,REVIEW_REQUIRED,intramuscular,False,True,False,True,False,MISSED_HUMAN_REVIEW

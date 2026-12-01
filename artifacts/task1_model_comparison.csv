@@ -1,0 +1,3 @@
+model,dataset,exact_match_accuracy,review_precision,review_recall,training
+Qwen2.5-0.5B-Instruct (base),Indian synthetic 100,0.0,0.049,0.1,Not fine-tuned
+Context-aware rule-based,Indian synthetic 100,0.93,1.0,0.65,No model training

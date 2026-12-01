@@ -1,0 +1,13 @@
+{
+    "model": "Context-aware rule-based baseline",
+    "dataset": "100-item synthetic Indian abbreviation set",
+    "total_cases": 100,
+    "answerable_cases": 80,
+    "overall_exact_match_accuracy": 0.93,
+    "answerable_exact_match_accuracy": 1.0,
+    "review_precision": 1.0,
+    "review_recall": 0.65,
+    "review_f1": 0.7878787878787878,
+    "training": "No training; manually defined context rules",
+    "clinical_validation": false
+}

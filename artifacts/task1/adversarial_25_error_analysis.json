@@ -1,0 +1,9 @@
+{
+    "total_cases": 25,
+    "correct_cases": 14,
+    "incorrect_cases": 11,
+    "missed_human_review": 7,
+    "unnecessary_human_review": 4,
+    "clinical_validation": false,
+    "interpretation": "Synthetic adversarial evaluation. Missed human-review cases indicate unsafe automatic expansions requiring further investigation."
+}

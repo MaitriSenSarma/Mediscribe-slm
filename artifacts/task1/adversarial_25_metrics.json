@@ -1,0 +1,14 @@
+{
+    "model": "Original context-aware rule-based baseline",
+    "dataset": "25 synthetic adversarial Indian abbreviation cases",
+    "total_cases": 25,
+    "answerable_cases": 10,
+    "human_review_cases": 15,
+    "overall_exact_match_accuracy": 0.56,
+    "answerable_exact_match_accuracy": 0.6,
+    "review_precision": 0.6666666666666666,
+    "review_recall": 0.5333333333333333,
+    "review_f1": 0.5925925925925926,
+    "clinical_validation": false,
+    "note": "Synthetic adversarial evaluation; not a clinical validation study."
+}

@@ -1,0 +1,69 @@
+{
+    "task": "Clinical abbreviation resolution",
+    "base_model": {
+        "model": "Qwen/Qwen2.5-0.5B-Instruct",
+        "evaluation": "Indian synthetic abbreviation test set",
+        "total_cases": 100,
+        "answerable_cases": 80,
+        "human_review_cases": 20,
+        "exact_match_accuracy": 0.0,
+        "review_precision": 0.049,
+        "review_recall": 0.1,
+        "review_f1": 0.066,
+        "inference_device": "CPU",
+        "training_status": "Base model, not fine-tuned",
+        "limitations": [
+            "Poor abbreviation resolution",
+            "Frequent incorrect review predictions",
+            "Not clinically validated"
+        ]
+    },
+    "rule_based_original_test": {
+        "model": "Context-aware rule-based baseline",
+        "dataset": "100-item synthetic Indian abbreviation set",
+        "total_cases": 100,
+        "answerable_cases": 80,
+        "overall_exact_match_accuracy": 0.93,
+        "answerable_exact_match_accuracy": 1.0,
+        "review_precision": 1.0,
+        "review_recall": 0.65,
+        "review_f1": 0.7878787878787878,
+        "training": "No training; manually defined context rules",
+        "clinical_validation": false
+    },
+    "rule_based_adversarial_test": {
+        "model": "Original context-aware rule-based baseline",
+        "dataset": "25 synthetic adversarial Indian abbreviation cases",
+        "total_cases": 25,
+        "answerable_cases": 10,
+        "human_review_cases": 15,
+        "overall_exact_match_accuracy": 0.56,
+        "answerable_exact_match_accuracy": 0.6,
+        "review_precision": 0.6666666666666666,
+        "review_recall": 0.5333333333333333,
+        "review_f1": 0.5925925925925926,
+        "clinical_validation": false,
+        "note": "Synthetic adversarial evaluation; not a clinical validation study."
+    },
+    "adversarial_error_analysis": {
+        "total_cases": 25,
+        "correct_cases": 14,
+        "incorrect_cases": 11,
+        "missed_human_review": 7,
+        "unnecessary_human_review": 4,
+        "clinical_validation": false,
+        "interpretation": "Synthetic adversarial evaluation. Missed human-review cases indicate unsafe automatic expansions requiring further investigation."
+    },
+    "qlora_training": {
+        "training_run_completed": true,
+        "adapter_weights_recovered": false,
+        "fine_tuned_evaluation_completed": false
+    },
+    "limitations": [
+        "Indian test set is synthetic and not clinically validated.",
+        "Rule-based mappings were manually authored.",
+        "Adversarial testing identified missed human-review cases.",
+        "Fine-tuned adapter weights were not recovered.",
+        "No clinical deployment or clinical validation was performed."
+    ]
+}

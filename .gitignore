@@ -1,0 +1,26 @@
+# Private datasets: keep these in Drive/Kaggle until licensing is confirmed
+data/raw/
+data/processed/
+
+# Model weights and checkpoints
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+*secret*
+*token*
+
+# Python and notebook temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store

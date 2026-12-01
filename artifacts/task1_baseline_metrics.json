@@ -1,0 +1,18 @@
+{
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "evaluation": "Indian synthetic abbreviation test set",
+    "total_cases": 100,
+    "answerable_cases": 80,
+    "human_review_cases": 20,
+    "exact_match_accuracy": 0.0,
+    "review_precision": 0.049,
+    "review_recall": 0.1,
+    "review_f1": 0.066,
+    "inference_device": "CPU",
+    "training_status": "Base model, not fine-tuned",
+    "limitations": [
+        "Poor abbreviation resolution",
+        "Frequent incorrect review predictions",
+        "Not clinically validated"
+    ]
+}

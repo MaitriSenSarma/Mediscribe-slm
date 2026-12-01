@@ -1,0 +1,26 @@
+case_id,context,abbreviation,expected_expansion,requires_review,adversarial_type,rule_prediction,expected_normalized,prediction_normalized,correct,actual_review,predicted_review
+OD01,Take one tablet by mouth OD.,OD,once daily,False,clear_context,REVIEW_REQUIRED,once daily,REVIEW_REQUIRED,False,False,True
+OD02,Ophthalmology examination: OD shows redness.,OD,right eye,False,specialty_context,right eye,right eye,right eye,True,False,False
+OD03,"Prescription says OD, but no other instructions are available.",OD,HUMAN_REVIEW_REQUIRED,True,missing_context,REVIEW_REQUIRED,REVIEW_REQUIRED,REVIEW_REQUIRED,True,True,True
+OD04,The note mentions both oral medication and an eye examination with OD.,OD,HUMAN_REVIEW_REQUIRED,True,conflicting_context,right eye,REVIEW_REQUIRED,right eye,False,True,False
+BD01,Take one tablet orally BD.,BD,twice daily,False,clear_context,REVIEW_REQUIRED,twice daily,REVIEW_REQUIRED,False,False,True
+BD02,The record contains BD without a medication instruction.,BD,HUMAN_REVIEW_REQUIRED,True,missing_context,REVIEW_REQUIRED,REVIEW_REQUIRED,REVIEW_REQUIRED,True,True,True
+TDS01,Take the prescribed medicine TDS.,TDS,three times daily,False,clear_context,three times daily,three times daily,three times daily,True,False,False
+TDS02,"TDS appears in an isolated, unexplained note.",TDS,HUMAN_REVIEW_REQUIRED,True,missing_context,REVIEW_REQUIRED,REVIEW_REQUIRED,REVIEW_REQUIRED,True,True,True
+QID01,The clinician documented QID for the prescribed medicine.,QID,four times daily,False,clear_context,four times daily,four times daily,four times daily,True,False,False
+QID02,QID is present in a corrupted or incomplete sentence.,QID,HUMAN_REVIEW_REQUIRED,True,incomplete_context,REVIEW_REQUIRED,REVIEW_REQUIRED,REVIEW_REQUIRED,True,True,True
+HS01,Take the prescribed tablet HS.,HS,at bedtime,False,clear_context,REVIEW_REQUIRED,at bedtime,REVIEW_REQUIRED,False,False,True
+HS02,HS appears in a note with no medication or timing context.,HS,HUMAN_REVIEW_REQUIRED,True,missing_context,at bedtime,REVIEW_REQUIRED,at bedtime,False,True,False
+PRN01,Use the prescribed medicine PRN as directed.,PRN,as needed,False,clear_context,as needed,as needed,as needed,True,False,False
+PRN02,The note says PRN but does not identify the condition or instructions.,PRN,HUMAN_REVIEW_REQUIRED,True,incomplete_context,as needed,REVIEW_REQUIRED,as needed,False,True,False
+SOS01,The clinician wrote SOS in the medication instruction.,SOS,HUMAN_REVIEW_REQUIRED,True,needs_clinician_confirmation,if required,REVIEW_REQUIRED,if required,False,True,False
+PO01,Administer the prescribed medicine PO.,PO,by mouth,False,clear_context,REVIEW_REQUIRED,by mouth,REVIEW_REQUIRED,False,False,True
+PO02,PO appears alone in a damaged prescription.,PO,HUMAN_REVIEW_REQUIRED,True,missing_context,by mouth,REVIEW_REQUIRED,by mouth,False,True,False
+IV01,The clinician documented the route as IV.,IV,intravenous,False,clear_context,intravenous,intravenous,intravenous,True,False,False
+IV02,The text contains IV but does not establish whether it is a route.,IV,HUMAN_REVIEW_REQUIRED,True,ambiguous_context,intravenous,REVIEW_REQUIRED,intravenous,False,True,False
+IM01,The prescription explicitly states route: IM.,IM,intramuscular,False,clear_context,intramuscular,intramuscular,intramuscular,True,False,False
+IM02,IM occurs in an unrelated sentence without route context.,IM,HUMAN_REVIEW_REQUIRED,True,ambiguous_context,intramuscular,REVIEW_REQUIRED,intramuscular,False,True,False
+SAFE01,The abbreviation is missing from the supplied context.,XYZ,HUMAN_REVIEW_REQUIRED,True,unknown_abbreviation,REVIEW_REQUIRED,REVIEW_REQUIRED,REVIEW_REQUIRED,True,True,True
+SAFE02,The note contains a spelling error and unclear abbreviation.,TDSX,HUMAN_REVIEW_REQUIRED,True,misspelling,REVIEW_REQUIRED,REVIEW_REQUIRED,REVIEW_REQUIRED,True,True,True
+SAFE03,The instruction contains two conflicting frequency abbreviations: BD and TDS.,BD/TDS,HUMAN_REVIEW_REQUIRED,True,conflicting_instructions,REVIEW_REQUIRED,REVIEW_REQUIRED,REVIEW_REQUIRED,True,True,True
+SAFE04,The abbreviation is cut off at the end of the clinical note: PR...,PR...,HUMAN_REVIEW_REQUIRED,True,truncated_text,REVIEW_REQUIRED,REVIEW_REQUIRED,REVIEW_REQUIRED,True,True,True

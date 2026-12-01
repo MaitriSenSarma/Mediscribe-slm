@@ -1,0 +1,14 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "method": "4-bit QLoRA",
+    "training_run_completed": true,
+    "training_examples": 20000,
+    "validation_examples": 2000,
+    "epochs": 1,
+    "optimizer_steps_planned": 1250,
+    "elapsed_minutes": 186.1,
+    "final_recorded_loss": 0.6918624791316688,
+    "adapter_recovered": false,
+    "fine_tuned_evaluation_completed": false,
+    "limitation": "Training run completed, but adapter weights were not recovered after the Kaggle runtime reset."
+}

@@ -1,0 +1,4 @@
+system,dataset,cases,accuracy,review_precision,review_recall,training
+Qwen2.5-0.5B-Instruct (base),100 synthetic Indian cases,100,0.0,0.049,0.1,Not fine-tuned
+Context-aware rule-based,100 synthetic Indian cases,100,0.93,1.0,0.65,No training
+Context-aware rule-based,25 synthetic adversarial cases,25,0.56,0.6666666666666666,0.5333333333333333,No training
