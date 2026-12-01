@@ -1,4 +1,4 @@
-# Private datasets: keep these in Drive/Kaggle until licensing is confirmed
+# Private datasets: keep in Drive/Kaggle until licensing is confirmed
 data/raw/
 data/processed/
 
@@ -16,10 +16,12 @@ models/
 !.env.example
 kaggle.json
 credentials.json
+*.token
 *secret*
 *token*
 
-# Python and notebook temporary files
+# Logs and temporary files
+*.log
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
