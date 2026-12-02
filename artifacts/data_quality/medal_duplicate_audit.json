@@ -1,0 +1,30 @@
+{
+  "within_split_exact_duplicates": {
+    "train": {
+      "rows": 99901,
+      "duplicate_rows": 0,
+      "unique_rows": 99901
+    },
+    "valid": {
+      "rows": 10003,
+      "duplicate_rows": 0,
+      "unique_rows": 10003
+    },
+    "test": {
+      "rows": 9996,
+      "duplicate_rows": 0,
+      "unique_rows": 9996
+    }
+  },
+  "cross_split_exact_duplicate_rows": {
+    "train_vs_valid": 0,
+    "train_vs_test": 0,
+    "valid_vs_test": 0
+  },
+  "cross_split_abstract_id_overlap": {
+    "train_vs_valid": 0,
+    "train_vs_test": 0,
+    "valid_vs_test": 0
+  },
+  "method": "Exact normalized match of context, abbreviation and label. This is not a near-duplicate or pretraining-contamination test."
+}

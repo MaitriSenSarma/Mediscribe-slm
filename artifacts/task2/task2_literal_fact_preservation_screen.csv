@@ -1,0 +1,101 @@
+test_id,fact_count,english_literal_facts_found,english_literal_coverage,english_unmatched_facts,hindi_literal_facts_found,hindi_literal_coverage,hindi_unmatched_facts,english_review_marker,hindi_review_marker
+D001,5,4,0.8,2 days,4,0.8,2 days,False,False
+D002,3,0,0.0,continue medicine;do not stop;consult doctor,0,0.0,continue medicine;do not stop;consult doctor,False,False
+D003,2,1,0.5,OPD,0,0.0,OPD;7 days,False,False
+D004,3,1,0.3333333333333333,keep dry;24 hours,0,0.0,dressing;keep dry;24 hours,False,False
+D005,3,2,0.6666666666666666,difficulty breathing,0,0.0,difficulty breathing;immediately;hospital,False,False
+D006,3,1,0.3333333333333333,bedtime;5 nights,0,0.0,prescribed tablet;bedtime;5 nights,False,False
+D007,2,0,0.0,avoid strenuous activity;until doctor review,0,0.0,avoid strenuous activity;until doctor review,False,False
+D008,2,1,0.5,next visit,0,0.0,all previous investigation reports;next visit,False,False
+D009,2,0,0.0,do not remove dressing;until treating team instructs,0,0.0,do not remove dressing;until treating team instructs,False,False
+D010,5,5,1.0,,0,0.0,5 mL;prescribed syrup;oral;at night;3 days,False,False
+D011,2,1,0.5,15 December 2026,0,0.0,15 December 2026;follow-up appointment,False,False
+D012,2,1,0.5,continue diet plan,0,0.0,continue diet plan;dietitian,False,False
+D013,1,0,0.0,insufficient medication details,0,0.0,insufficient medication details,False,False
+D014,2,1,0.5,twice daily,2,1.0,,False,False
+D015,1,0,0.0,referenced instruction unavailable,0,0.0,referenced instruction unavailable,True,True
+D016,2,2,1.0,,0,0.0,medicine;food,False,False
+D017,2,2,1.0,,0,0.0,medicine;before meals,False,False
+D018,2,1,0.5,after meals,0,0.0,medicine;after meals,False,False
+D019,2,0,0.0,tablet whole;water,0,0.0,tablet whole;water,False,False
+D020,2,0,0.0,do not stop;suddenly,0,0.0,do not stop;suddenly,False,False
+D021,2,1,0.5,every morning,0,0.0,one tablet;every morning,False,False
+D022,1,0,0.0,every evening,0,0.0,every evening,False,False
+D023,2,2,1.0,,0,0.0,eye drops;affected eye,False,False
+D024,2,1,0.5,ointment,0,0.0,ointment;affected area,False,False
+D025,2,2,1.0,,0,0.0,medicine;full glass of water,False,False
+D026,2,2,1.0,,0,0.0,250 mg;daily,False,False
+D027,3,1,0.3333333333333333,2 tablets;3 days,0,0.0,2 tablets;night;3 days,False,False
+D028,2,2,1.0,,0,0.0,10 mL;twice daily,False,False
+D029,2,1,0.5,as instructed,0,0.0,inhaler;as instructed,False,False
+D030,2,1,0.5,5 days,0,0.0,medicine;5 days,False,False
+D031,2,1,0.5,review,0,0.0,review;3 days,False,False
+D032,2,0,0.0,follow-up;next Monday,0,0.0,follow-up;next Monday,False,False
+D033,2,0,0.0,blood test reports;next visit,1,0.5,blood test reports,False,False
+D034,2,1,0.5,20 January 2027,0,0.0,20 January 2027;clinic,False,False
+D035,2,1,0.5,follow-up,0,0.0,2 weeks;follow-up,False,False
+D036,2,2,1.0,,0,0.0,10 AM;review,False,False
+D037,2,1,0.5,next visit,0,0.0,discharge summary;next visit,False,False
+D038,2,1,0.5,7 days,0,0.0,outpatient department;7 days,False,False
+D039,2,1,0.5,5 February 2027,0,0.0,5 February 2027;appointment,False,False
+D040,2,0,0.0,contact clinic;cannot attend,0,0.0,contact clinic;cannot attend,False,False
+D041,3,1,0.3333333333333333,clean;dry,0,0.0,wound;clean;dry,False,False
+D042,2,2,1.0,,0,0.0,do not scratch;wound,False,False
+D043,2,0,0.0,change dressing;nurse instructions,0,0.0,change dressing;nurse instructions,False,False
+D044,2,1,0.5,until next review,0,0.0,bandage;until next review,False,False
+D045,2,0,0.0,wash hands;before touching wound,0,0.0,wash hands;before touching wound,False,False
+D046,2,1,0.5,do not soak,0,0.0,do not soak;wound,False,False
+D047,3,1,0.3333333333333333,dry;48 hours,0,0.0,dressing;dry;48 hours,False,False
+D048,2,0,0.0,dressing becomes loose;return,0,0.0,dressing becomes loose;return,False,False
+D049,2,1,0.5,do not remove stitches,0,0.0,do not remove stitches;yourself,False,False
+D050,1,0,0.0,protect injured area,0,0.0,protect injured area,False,False
+D051,3,1,0.3333333333333333,immediately;hospital,0,0.0,severe chest pain;immediately;hospital,False,False
+D052,2,0,0.0,breathing difficulty;urgent help,0,0.0,breathing difficulty;urgent help,False,False
+D053,3,3,1.0,,0,0.0,faint;immediately;hospital,False,False
+D054,2,0,0.0,bleeding does not stop;immediate help,0,0.0,bleeding does not stop;immediate help,False,False
+D055,2,1,0.5,contact hospital,0,0.0,high fever;contact hospital,False,False
+D056,3,1,0.3333333333333333,immediately;return,0,0.0,sudden weakness;immediately;return,False,False
+D057,2,0,0.0,severe allergy;urgent help,0,0.0,severe allergy;urgent help,False,False
+D058,2,0,0.0,unconscious;emergency department,0,0.0,unconscious;emergency department,False,False
+D059,2,0,0.0,vomiting continues;hospital,0,0.0,vomiting continues;hospital,False,False
+D060,2,1,0.5,immediate help,0,0.0,severe bleeding;immediate help,False,False
+D061,2,0,0.0,avoid heavy lifting;until review,0,0.0,avoid heavy lifting;until review,False,False
+D062,2,0,0.0,walk gently;as tolerated,0,0.0,walk gently;as tolerated,False,False
+D063,2,1,0.5,when tired,0,0.0,rest;when tired,False,False
+D064,2,2,1.0,,0,0.0,avoid strenuous exercise;7 days,False,False
+D065,2,2,1.0,,0,0.0,do not drive;until cleared,False,False
+D066,2,0,0.0,normal activities;doctor advice,0,0.0,normal activities;doctor advice,False,False
+D067,2,0,0.0,avoid repeated stairs;2 days,0,0.0,avoid repeated stairs;2 days,False,False
+D068,2,1,0.5,daytime,0,0.0,short walks;daytime,False,False
+D069,2,1,0.5,do not lift heavy weights,0,0.0,do not lift heavy weights;14 days,False,False
+D070,2,1,0.5,until next review,0,0.0,rest;until next review,False,False
+D071,2,1,0.5,diet plan,0,0.0,diet plan;dietitian,False,False
+D072,2,1,0.5,care team instructions,0,0.0,water;care team instructions,False,False
+D073,2,0,0.0,avoid listed foods;discharge plan,0,0.0,avoid listed foods;discharge plan,False,False
+D074,2,2,1.0,,0,0.0,soft diet;continue,False,False
+D075,2,0,0.0,small meals;as advised,0,0.0,small meals;as advised,False,False
+D076,2,1,0.5,unless instructed,0,0.0,do not skip meals;unless instructed,False,False
+D077,2,2,1.0,,0,0.0,feeding plan;documented,False,False
+D078,2,0,0.0,fluid instructions;discharge papers,0,0.0,fluid instructions;discharge papers,False,False
+D079,2,0,0.0,food plan;before discharge,0,0.0,food plan;before discharge,False,False
+D080,2,0,0.0,ask care team;unclear instructions,0,0.0,ask care team;unclear instructions,False,False
+D081,1,0,0.0,medicine name missing,0,0.0,medicine name missing,True,True
+D082,1,0,0.0,dose unreadable,0,0.0,dose unreadable,True,True
+D083,1,0,0.0,frequency missing,0,0.0,frequency missing,True,True
+D084,1,0,0.0,route unclear,0,0.0,route unclear,True,True
+D085,1,0,0.0,date unreadable,0,0.0,date unreadable,True,True
+D086,1,0,0.0,medicine list missing,0,0.0,medicine list missing,True,True
+D087,1,0,0.0,earlier plan unavailable,0,0.0,earlier plan unavailable,True,True
+D088,1,0,0.0,number unclear,0,0.0,number unclear,True,True
+D089,1,0,0.0,abbreviation unclear,0,0.0,abbreviation unclear,True,True
+D090,1,0,0.0,instruction incomplete,0,0.0,instruction incomplete,True,True
+D091,2,1,0.5,temperature record,0,0.0,temperature record;twice daily,False,False
+D092,2,1,0.5,hospital provided,0,0.0,walking aid;hospital provided,False,False
+D093,2,1,0.5,safe place,0,0.0,follow-up card;safe place,False,False
+D094,2,0,0.0,do not apply cream;unless instructed,0,0.0,do not apply cream;unless instructed,False,False
+D095,3,3,1.0,,0,0.0,sudden severe pain;immediately;return,False,False
+D096,2,1,0.5,until next review,0,0.0,activity plan;until next review,False,False
+D097,2,1,0.5,current medicine list,0,0.0,current medicine list;bring,False,False
+D098,1,0,0.0,missing discharge summary page,0,0.0,missing discharge summary page,True,True
+D099,1,0,0.0,duration unreadable,0,0.0,duration unreadable,True,True
+D100,1,0,0.0,attachment unavailable,0,0.0,attachment unavailable,True,True

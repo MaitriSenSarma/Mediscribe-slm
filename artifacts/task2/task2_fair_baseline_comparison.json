@@ -1,0 +1,26 @@
+[
+  {
+    "baseline": "Qwen2.5-0.5B",
+    "answerable_examples": 86,
+    "english_exact_matches": 1,
+    "english_exact_match_rate": 0.011627906976744186,
+    "hindi_exact_matches": 0,
+    "hindi_exact_match_rate": 0.0
+  },
+  {
+    "baseline": "Qwen2.5-7B",
+    "answerable_examples": 86,
+    "english_exact_matches": 5,
+    "english_exact_match_rate": 0.05813953488372093,
+    "hindi_exact_matches": 0,
+    "hindi_exact_match_rate": 0.0
+  },
+  {
+    "baseline": "Python rule-based",
+    "answerable_examples": 86,
+    "english_exact_matches": 4,
+    "english_exact_match_rate": 0.046511627906976744,
+    "hindi_exact_matches": 0,
+    "hindi_exact_match_rate": 0.0
+  }
+]

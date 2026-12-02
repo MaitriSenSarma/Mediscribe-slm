@@ -1,0 +1,24 @@
+{
+  "dataset": "MeDAL",
+  "full_name": "Medical Abbreviation Disambiguation Dataset for Natural Language Understanding Pretraining",
+  "authors": [
+    "Zhi Wen",
+    "Xing Han Lu",
+    "Siva Reddy"
+  ],
+  "year": 2020,
+  "source": "Zenodo",
+  "zenodo_record": "4482922",
+  "doi": "10.5281/zenodo.4482922",
+  "paper": "https://aclanthology.org/2020.clinicalnlp-1.15/",
+  "data_origin": "PubMed/MEDLINE-derived medical abstracts",
+  "licence_status": "Underlying abstract copyright may vary. No unrestricted redistribution licence is assumed.",
+  "attribution": "Courtesy of the U.S. National Library of Medicine. NLM does not endorse this project.",
+  "redistribution_policy": "Do not redistribute raw abstracts or processed text as an unrestricted dataset. Retain provenance and refer users to the original source.",
+  "project_data": {
+    "train_rows": 99901,
+    "validation_rows": 10003,
+    "test_rows": 9996,
+    "real_patient_data_used": false
+  }
+}

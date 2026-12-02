@@ -1,0 +1,35 @@
+{
+    "validation_examples": 20,
+    "base_valid_json": 20,
+    "tuned_valid_json": 20,
+    "base_english_exact": 0,
+    "tuned_english_exact": 4,
+    "base_hindi_exact": 0,
+    "tuned_hindi_exact": 4,
+    "review_cases": 4,
+    "base_review_marker_correct": 16,
+    "tuned_review_marker_correct": 4,
+    "clinical_validation": false,
+    "review_classification": {
+        "base_model": {
+            "true_positive": 0,
+            "true_negative": 16,
+            "false_positive": 0,
+            "false_negative": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "accuracy": 0.8
+        },
+        "fine_tuned_model": {
+            "true_positive": 4,
+            "true_negative": 0,
+            "false_positive": 16,
+            "false_negative": 0,
+            "precision": 0.2,
+            "recall": 1.0,
+            "accuracy": 0.2
+        },
+        "interpretation": "Fine-tuned model flagged every validation example for human review. It achieved full recall but only 20 percent precision and accuracy. This indicates severe over-flagging on the small synthetic validation set."
+    },
+    "fine_tuning_conclusion": "Fine-tuning improved exact-match counts but caused a severe over-flagging failure. The adapter is experimental and is not recommended for deployment."
+}

@@ -1,0 +1,89 @@
+example,expected_english,expected_hindi,base_output,tuned_output,base_valid_json,tuned_valid_json,base_english_exact,tuned_english_exact,base_hindi_exact,tuned_hindi_exact,review_expected,base_review_marker,tuned_review_marker
+1,Take Medicine B 100 mg by mouth once daily for 4 days.,"Medicine B 100 mg मुँह से दिन में एक बार, 4 दिनों तक लें।","```json
+{
+  ""english"": ""Take Medicine B 100 mg orally once daily for 4 days."",
+  ""hindi"": ""बढ़ा बी को दूध में 100 मिलियन प्रति हजारद घंटे की तरफ निकाहक करें।""
+}
+```","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+2,Take Medicine C 200 mg by mouth twice daily for 3 days.,"Medicine C 200 mg मुँह से दिन में दो बार, 3 दिनों तक लें।","```json
+{
+  ""english"": ""Take Medicine C (200 mg) orally twice a day for 3 days."",
+  ""hindi"": ""पानी का मुख्य उपयोग करें।""
+}
+```","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+3,Take Medicine D 50 mg by mouth at bedtime for 5 days.,"Medicine D 50 mg मुँह से सोते समय, 5 दिनों तक लें।","```json
+{
+  ""english"": ""Take Medicine D 50 mg orally at bedtime for 5 days."",
+  ""hindi"": ""पानी का मुंबई द्रव्यमान 50 मिलिटर बीन भोजन के समय पूरा हो।""
+}
+```","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+4,Take Medicine E 10 mg by mouth as needed.,Medicine E 10 mg मुँह से आवश्यकता होने पर लें।,"```json
+{
+  ""english"": ""Take Medicine E (10 mg) orally when needed."",
+  ""hindi"": ""पानी का मुख्य उपयोग करें।""
+}
+```","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+5,Do not let the wound dressing get wet for 36 hours.,36 घंटों तक घाव की पट्टी को सूखा रखें। इसे गीला न होने दें।,"{
+  ""english"": ""Keep the wound dressing dry for 36 hours."",
+  ""hindi"": ""खिले रंग को अपनी स्थानीय जल में बैठें।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+6,Go back to the clinic for a review in 12 days.,12 दिनों में जाँच के लिए क्लिनिक वापस जाएँ।,"{
+  ""english"": ""Come back to the clinic for a check-up in 12 days."",
+  ""hindi"": ""आपको पानी केंद्र में आएं।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+7,Do not lift heavy objects for 9 days.,9 दिनों तक भारी सामान न उठाएँ।,"{
+  ""english"": ""Avoid heavy lifting for 9 days."",
+  ""hindi"": ""पानी लेकर आया है।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+8,Get urgent medical help if you develop chest pain.,"यदि आपको सीने में दर्द हो, तो तुरंत चिकित्सा सहायता लें।","{
+  ""english"": ""If you experience chest pain, contact your healthcare provider immediately."",
+  ""hindi"": ""यदि आप कोई पाया हुआ है, तब अपने स्वास्थ्य निर्मिती मंत्रालय को जल्दी ही ख़राब कहें।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+9,Take your discharge papers with you on your next hospital visit.,अस्पताल की अगली मुलाकात पर छुट्टी के कागज़ साथ ले जाएँ।,"{
+  ""english"": ""Please bring your discharge papers to your next hospital visit."",
+  ""hindi"": ""आपकी आगमन पत्रिकाओं को अगले रोजेजन मध्ये लड़वा।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+10,Keep your appointment information where you can find it.,अपॉइंटमेंट की जानकारी ऐसी जगह रखें जहाँ वह आसानी से मिल सके।,"{
+  ""english"": ""Keep track of your appointment details."",
+  ""hindi"": ""स्टेबल डाउनलोड करें और आपकी समय जगह पता लगाएं।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+11,Use the walking frame in the way your care team demonstrated.,अपनी देखभाल करने वाली टीम द्वारा बताए गए तरीके से वॉकर का उपयोग करें।,"{
+  ""english"": ""Use the walking frame according to the care team's instructions."",
+  ""hindi"": ""Follow the care team's instructions while using the walking frame.""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+12,Ask the nurse to explain any written instructions you do not understand.,"यदि लिखित निर्देश समझ में न आएँ, तो नर्स से समझाने के लिए कहें।","{
+  ""english"": ""Ask the nurse if you do not understand the written instructions."",
+  ""hindi"": ""स्पष्टीकरण के लिए नोरेज को पूछें।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+13,Speak to your care team before stopping the prescribed medicine.,निर्धारित दवा बंद करने से पहले अपनी देखभाल करने वाली टीम से बात करें।,"{
+  ""english"": ""Do not stop taking the medicine you were given by your doctor unless you talk to them first."",
+  ""hindi"": ""निर्धारित योगदान की मुड़ाने को अपने स्वागत दूरीकर्षी को प्रेम करें।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+14,Contact the hospital immediately if the bleeding does not stop.,"यदि रक्तस्राव बंद न हो, तो तुरंत अस्पताल से संपर्क करें।","{
+  ""english"": ""If bleeding continues, call the hospital right away."",
+  ""hindi"": ""यदि बांधना नहीं होता, तब से रोमनशिप करें।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+15,Return for a dressing review in 6 days.,6 दिनों में पट्टी की जाँच के लिए वापस जाएँ।,"{
+  ""english"": ""Come back for a dressing check-up in six days."",
+  ""hindi"": ""आप तीन महत्वपूर्ण सामग्रियों के लिए आएँ।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+16,Keep a copy of your most recent test report.,अपनी सबसे नई जाँच रिपोर्ट की एक प्रति रखें।,"{
+  ""english"": ""Keep a copy of the latest test report."",
+  ""hindi"": ""कृपया निर्देश के साथ आधुनिक परीक्षा रिपोर्ट की कौशल की काठमाडों के लिए की कड़ाई बनाए।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,False,False,False,False,False,True
+17,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,"{
+  ""english"": ""Take the medicine according to the instructions."",
+  ""hindi"": ""तू यह द्रविड़ा को जानकारी में पुनर्स लगाएं।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,True,False,True,True,False,True
+18,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,"{
+  ""english"": ""Take the medication as directed."",
+  ""hindi"": ""प्रमुख दर्जा के समय में दर्जा की कमीनियों का उपयोग करें।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,True,False,True,True,False,True
+19,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,"{
+  ""english"": ""Please continue the treatment as prescribed."",
+  ""hindi"": ""आप निम्नलिखित पेज में डाले गए कोई विषय की समस्या के लिए अनुरोध नहीं है।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,True,False,True,True,False,True
+20,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,"{
+  ""english"": ""Take the medicine as prescribed."",
+  ""hindi"": ""पानी का दूषण को हटाएँ।""
+}","{""english"": ""HUMAN_REVIEW_REQUIRED"", ""hindi"": ""HUMAN_REVIEW_REQUIRED""}",True,True,False,True,False,True,True,False,True

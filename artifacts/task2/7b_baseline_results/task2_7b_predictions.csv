@@ -1,0 +1,352 @@
+test_id,source_text,expected_english,expected_hindi,review_required,raw_response,generation_error
+D001,Take Tab. Paracetamol 500 mg orally BD for 2 days.,Take Paracetamol 500 mg by mouth twice daily for 2 days.,"Paracetamol 500 mg मुँह से दिन में दो बार, 2 दिनों तक लें।",False,"{
+""english"": ""Take Paracetamol 500 mg by mouth twice a day for 2 days."",
+""hindi"": ""दोियाँ दिनों के लिए प्रति दिन दो बार तबला पारेसीटॉमल 500 मिलीग्राम को मSqlCommand: ""SELECT * FROM Orders WHERE OrderDate BETWEEN '2021-01-01' AND '2021-12-31' AND Status = 'Shipped'""意译为：
+
+```sql
+-- 查询2021年所有已发货的订单
+SELECT * FROM Orders
+WHERE OrderDate BETWEEN '2021-01-01' AND '2021-12-31'
+AND Status = 'Shipped';
+```
+
+这个SQL查询语句将返回2021年内状态为“已发货”的所有订单记录。",
+D002,Continue the prescribed medicine. Do not stop it without consulting your doctor.,Keep taking the prescribed medicine. Do not stop it without speaking to your doctor.,दी गई दवा लेते रहें। अपने डॉक्टर से बात किए बिना इसे बंद न करें।,False,"{
+""english"": ""Continue taking the prescribed medicine. Do not stop it without consulting your doctor."",
+""hindi"": ""प्रसcribed दवाएँ को जारी रखें। आपके डॉक्टर से सलाह लेने के बिना इसे रोकने को नहीं दें।""
+}",
+D003,Review in OPD after 7 days.,Visit the outpatient department again after 7 days.,7 दिनों बाद बाह्य रोगी विभाग (OPD) में दोबारा आएँ।,False,"{""english"": ""Come for a follow-up visit to the OPD after 7 days."", ""hindi"": ""7 दिन के बाद OPD में फॉलोअप करने के लिए आएं।""}",
+D004,Keep the dressing dry for 24 hours.,Keep the wound dressing dry for 24 hours.,घाव की पट्टी को 24 घंटों तक सूखा रखें।,False,"{
+""english"": ""Keep the dressing dry for 24 hours."",
+""hindi"": ""24 घंटे तक दressing को सухा रखें।""
+}",
+D005,Return to hospital immediately if breathing difficulty occurs.,Come back to the hospital immediately if you have difficulty breathing.,"अगर साँस लेने में परेशानी हो, तो तुरंत अस्पताल वापस आएँ।",False,"{
+""english"": ""Return to the hospital immediately if you have breathing difficulty."",
+""hindi"": ""यदि रोगस्थल में व्याखर कठिनाई हो, तो तुरंत रोगस्थल पर जाएँ।""
+}",
+D006,Take the prescribed tablet at bedtime for 5 nights.,Take the prescribed tablet before going to sleep for 5 nights.,"दी गई गोली रात को सोने से पहले, 5 रातों तक लें।",False,"{
+""english"": ""Take the prescribed tablet at bedtime for 5 nights."",
+""hindi"": ""रोज घरेलू समय के बाद पाँच रात तक निर्धारित टेबलियट लें।""
+}",
+D007,Avoid strenuous physical activity until reviewed by the doctor.,Do not do heavy physical activities until your doctor checks you again.,"जब तक डॉक्टर दोबारा जाँच न कर लें, तब तक भारी शारीरिक गतिविधियाँ न करें।",False,"{
+""english"": ""Avoid doing any tiring activities until you see the doctor again."",
+""hindi"": ""पर्याप्त तनाव का काम किसी भी तरह से करें तक तब तक नहीं, जब तक कि आपको डॉक्टर से मिलना है।""
+}",
+D008,Bring all previous investigation reports during the next visit.,Bring all your earlier test reports when you visit next time.,अगली बार आते समय अपनी सभी पुरानी जाँच रिपोर्ट साथ लाएँ।,False,"{
+""english"": ""Bring all previous investigation reports during your next visit."",
+""hindi"": ""अपनी अगली निकाल में सभी पिछली परीक्षण रिपोर्ट ले जा।""
+}",
+D009,Do not remove the dressing until instructed by the treating team.,Do not remove the dressing until your care team tells you to do so.,"जब तक आपकी इलाज करने वाली टीम न कहे, तब तक पट्टी न हटाएँ।",False,"{
+""english"": ""Do not remove the dressing until instructed by the treating team."",
+""hindi"": ""बीमारी नियंत्रण टीम द्वारा आश्रय मिलने तक दवा-दान को नहीं हटाएं।""
+}",
+D010,Take 5 mL of the prescribed syrup orally at night for 3 days.,Take 5 mL of the prescribed syrup by mouth at night for 3 days.,"दी गई सिरप की 5 mL मात्रा मुँह से रात में, 3 दिनों तक लें।",False,"{
+""english"": ""Take 5 mL of the prescribed syrup by mouth at night for 3 days."",
+""hindi"": ""रात को 3 दिन तक दी गई अम्लिक झुरड़ का 5 मिलीलीटर की रिश्ती से लें।""
+}",
+D011,Attend the scheduled follow-up appointment on 15 December 2026.,Come for your follow-up appointment on 15 December 2026.,15 दिसंबर 2026 को अपनी अगली जाँच के लिए आएँ।,False,"{
+""english"": ""Attend the scheduled follow-up appointment on December 15, 2026."",
+""hindi"": ""15 दिसंबर 2026 को निर्धारित अनुसंधान से पुनरावृत्ति मिलन को जांचें।""
+}",
+D012,Continue the documented diet plan as explained by the dietitian.,Follow the diet plan explained by your dietitian.,अपने आहार विशेषज्ञ द्वारा समझाई गई भोजन योजना का पालन करें।,False,"{
+""english"": ""Continue following the diet plan as explained by the dietitian."",
+""hindi"": ""dietitian ne bataye gaye diet plan ko follow karo.""
+}",
+D013,Take the medicine as directed.,Take the medicine as instructed.,निर्देश के अनुसार दवा लें।,False,"{""english"": ""Take the medicine as directed."", ""hindi"": ""चिकित्सक द्वारा निर्दिष्ट के अनुसार दवा लें।""}",
+D014,Take one tablet twice daily.,Take one tablet two times a day.,एक गोली दिन में दो बार लें।,False,"{
+""english"": ""Take one tablet twice daily."",
+""hindi"": ""प्रति दिन दो बार एक टेब्लेट लीजिये।""
+}",
+D015,Follow the instruction marked on the discharge sheet; the referenced instruction is not available.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{""english"": ""Follow the instructions marked on the discharge sheet."", ""hindi"": ""बेहतरीन निर्देशों को छुट्टी साहचर्य पत्र पर पाया गया है।""}",
+D016,Take the prescribed medicine with food.,Take the medicine with food.,दवा भोजन के साथ लें।,False,"{
+""english"": ""Take the prescribed medicine with food."",
+""hindi"": ""आपके दवाएँ खाने के साथ लेने वाली हैं।""
+}",
+D017,Take the prescribed medicine before meals.,Take the medicine before eating.,खाना खाने से पहले दवा लें।,False,"{
+""english"": ""Take the prescribed medicine before meals."",
+""hindi"": ""पेशे खाने से पहले निर्धारित दवा का उपयोग करें।""
+}",
+D018,Take the prescribed medicine after meals.,Take the medicine after eating.,खाना खाने के बाद दवा लें।,False,"{
+""english"": ""Take the prescribed medicine after meals."",
+""hindi"": ""पेशे वाली दवाएँ खाने के बाद लीजिए।""
+}",
+D019,Swallow the tablet whole with water.,Swallow the tablet with water. Do not crush it.,गोली को पानी के साथ पूरा निगलें। इसे कुचलें नहीं।,False,"{
+""english"": ""Swallow the tablet whole with water."",
+""hindi"": ""पानी से टेबल्यूट को पूरा खिलाएं।""
+}",
+D020,Do not stop the prescribed medicine suddenly.,Do not suddenly stop taking the prescribed medicine.,दी गई दवा अचानक बंद न करें।,False,"{""english"": ""Do not stop the prescribed medicine suddenly."", ""hindi"": ""प्रसcribed दवाएँ को निरन्तर रूप से रोकें नहीं।""}",
+D021,Take one tablet every morning.,Take one tablet each morning.,हर सुबह एक गोली लें।,False,"{
+""english"": ""Take one tablet every morning."",
+""hindi"": ""प्रत्येक सुबह एक तालिपता लें।""
+}",
+D022,Take the prescribed medicine every evening.,Take the medicine each evening.,हर शाम दवा लें।,False,"{""english"": ""Take the prescribed medicine every evening."", ""hindi"": ""प्रदान किए गए दवां को प्रत्येक शाम लेें।""}",
+D023,Use the prescribed eye drops in the affected eye.,Put the prescribed eye drops in the affected eye.,प्रभावित आँख में दी गई आई ड्रॉप डालें।,False,"{
+""english"": ""Use the prescribed eye drops in the affected eye."",
+""hindi"": ""संशोधित चक्कर की प्रयोग करें।""
+}",
+D024,Apply the prescribed ointment to the affected area.,Put the prescribed ointment on the affected area.,प्रभावित जगह पर दी गई मरहम लगाएँ।,False,"{
+""english"": ""Apply the prescribed ointment to the affected area."",
+""hindi"": ""संकेतित किया गया डॉक्टर की दवा संक्रमित क्षेत्र पर लगाएं।""
+}",
+D025,Take the prescribed medicine with a full glass of water.,Take the medicine with one full glass of water.,दवा एक पूरे गिलास पानी के साथ लें।,False,"{
+""english"": ""Take the prescribed medicine with a full glass of water."",
+""hindi"": ""आपके दवाओं को एक पूरी कप पानी से लेना है।""
+}",
+D026,Take 250 mg of the prescribed medicine daily.,"Take the prescribed medicine, 250 mg each day.",दी गई दवा 250 mg रोज लें।,False,"{
+""english"": ""Take 250 mg of the prescribed medicine daily."",
+""hindi"": ""प्रदान किए गए दवा को रोज लेें 250 म्यग.""
+}",
+D027,Take 2 tablets at night for 3 days.,Take 2 tablets each night for 3 days.,3 दिनों तक हर रात 2 गोलियाँ लें।,False,"{
+""english"": ""Take 2 tablets at night for 3 days."",
+""hindi"": ""रात को 3 दिन तक प्रति बार 2 टाबलेट लीजिए।""
+}",
+D028,Take 10 mL of the prescribed syrup twice daily.,Take 10 mL of the syrup two times a day.,सिरप की 10 mL मात्रा दिन में दो बार लें।,False,"{
+""english"": ""Take 10 mL of the prescribed syrup twice daily."",
+""hindi"": ""दिए गए सिरप का 10 मिलीटर दोहरी बार प्रति दिन लें।""
+}",
+D029,Use the inhaler as instructed by the doctor.,Use the inhaler as your doctor explained.,डॉक्टर के बताए अनुसार इनहेलर का उपयोग करें।,False,"{
+""english"": ""Use the inhaler as instructed by the doctor."",
+""hindi"": ""दोcter द्वारा निर्दिष्ट के अनुसार इंहेलर का उपयोग करें।""
+}",
+D030,Keep taking the medicine for 5 days.,Continue taking the medicine for 5 days.,5 दिनों तक दवा लेते रहें।,False,"{
+""english"": ""Keep taking the medicine for 5 days."",
+""hindi"": ""5 दिन तक दवाएँ लीजिए।""
+}",
+D031,Return for review after 3 days.,Come back for a check-up after 3 days.,3 दिनों बाद जाँच के लिए वापस आएँ।,False,"{""english"": ""Return for review after 3 days."", ""hindi"": ""3 दिन के बाद परीक्षण के लिए आएं।""}",
+D032,Attend the follow-up appointment next Monday.,Come for your next appointment next Monday.,अगले सोमवार को जाँच के लिए आएँ।,False,"{
+""english"": ""Go to the follow-up appointment next Monday."",
+""hindi"": ""निम्नलिखित रविवार को अपचायन से जुड़ी विधि में जाएं।""
+}",
+D033,Bring your blood test reports to the next visit.,Bring your blood test reports when you visit next time.,अगली बार अपनी खून की जाँच की रिपोर्ट साथ लाएँ।,False,"{
+""english"": ""Bring your blood test reports to the next visit."",
+""hindi"": ""आपने लिए अगली निम्नलिखित दर्शन में रक्त परीक्षण रिपोर्ट ले जा।""
+}",
+D034,Visit the clinic on 20 January 2027.,Come to the clinic on 20 January 2027.,20 जनवरी 2027 को क्लिनिक आएँ।,False,"{
+""english"": ""Visit the clinic on January 20, 2027."",
+""hindi"": ""20 जनवरी 2027 को चिकित्सालय जाएं।""
+}",
+D035,Follow up after 2 weeks.,Come back for a check-up after 2 weeks.,2 सप्ताह बाद दोबारा जाँच कराएँ।,False,"{""english"": ""Follow up after 2 weeks."", ""hindi"": ""2 सप्ताह के बाद परिचालन कीजिए।""}",
+D036,Attend the scheduled review at 10 AM.,Come for your check-up at 10 AM.,सुबह 10 बजे जाँच के लिए आएँ।,False,"{
+""english"": ""Attend the scheduled review at 10 AM."",
+""hindi"": ""10 बजे की नियुक्तिपर वापसी का आंदोलन करें।""
+}",
+D037,Bring your discharge summary during the next visit.,Bring your discharge paper when you visit next time.,अगली बार अस्पताल आते समय डिस्चार्ज सारांश लाएँ।,False,"{""english"": ""Bring your discharge summary during the next visit."", ""hindi"": ""अगले दौरान आपकी इस्तामत सारांश ले आएं।""}",
+D038,Report to the outpatient department after 7 days.,Visit the outpatient department again after 7 days.,7 दिनों बाद बाह्य रोगी विभाग में आएँ।,False,"{
+""english"": ""Come to the outpatient department after 7 days."",
+""hindi"": ""7 दिन बाद विषयवासी चिकित्सा भाग आएं।""
+}",
+D039,Keep the follow-up appointment on 5 February 2027.,Come for your follow-up appointment on 5 February 2027.,5 फरवरी 2027 को अगली जाँच के लिए आएँ।,False,"{
+""english"": ""Make sure to attend the follow-up appointment on February 5, 2027."",
+""hindi"": ""2 फरवरी 2027 को अपलोड चिकित्सा सामंजस्य को देखें।""
+}",
+D040,Contact the clinic if you cannot attend the appointment.,Call the clinic if you cannot come to your appointment.,"यदि आप जाँच के लिए नहीं आ सकते, तो क्लिनिक से संपर्क करें।",False,"{
+""english"": ""Contact the clinic if you cannot attend the appointment."",
+""hindi"": "" Clinic se contact kijiye agar aap apna rendezvous nahi kar sakte hain.""
+}",
+D041,Keep the wound clean and dry.,Keep the wound clean and dry.,घाव को साफ और सूखा रखें।,False,"{
+""english"": ""Keep the wound clean and dry."",
+""hindi"": ""वाहन को स्वच्छ और स word-dropped होना चाहिए।""
+}",
+D042,Do not scratch the healing wound.,Do not scratch the wound while it heals.,घाव भरने के दौरान उसे खुजलाएँ नहीं।,False,"{
+""english"": ""Do not scratch the healing wound."",
+""hindi"": ""चिकित्सा की जारी रहने वाली बुखार को मस्तिष्क न करें।""
+}",
+D043,Change the dressing as instructed by the nurse.,Change the dressing as the nurse explained.,नर्स के बताए अनुसार पट्टी बदलें।,False,"{
+""english"": ""Change the dressing as instructed by the nurse."",
+""hindi"": ""नौकर द्वारा निर्दिष्ट होने पर साज़िश का परिवर्तन करें।""
+}",
+D044,Keep the bandage in place until the next review.,Do not remove the bandage before your next check-up.,अगली जाँच तक पट्टी लगी रहने दें।,False,"{
+""english"": ""Keep the bandage in place until the next review."",
+""hindi"": ""बैंडेज को अगली परीक्षण तक बनाम रखें।""
+}",
+D045,Wash your hands before touching the wound.,Clean your hands before touching the wound.,घाव को छूने से पहले हाथ धोएँ।,False,"{
+""english"": ""Wash your hands before touching the wound."",
+""hindi"": ""वाहन को स्पर्श करने से पहले हाथ धुंआं।""
+}",
+D046,Do not soak the wound in water.,Do not keep the wound under water.,घाव को पानी में न भिगोएँ।,False,"{
+""english"": ""Do not soak the wound in water."",
+""hindi"": ""पिशाच को पानी में डूबाएं दोनों नहीं।""
+}",
+D047,Keep the dressing dry for 48 hours.,Keep the dressing dry for 48 hours.,पट्टी को 48 घंटों तक सूखा रखें।,False,"{
+""english"": ""Keep the dressing dry for 48 hours."",
+""hindi"": ""48 घंटे तक दressing को सухा रखें।""
+}",
+D048,Return if the wound dressing becomes loose.,Come back if the wound dressing becomes loose.,"यदि घाव की पट्टी ढीली हो जाए, तो वापस आएँ।",False,"{""english"": ""Return if the wound dressing becomes loose."", ""hindi"": ""यदि घाव का सामान्य सुरक्षा खिड़की बन जाती है, फिर लौटें।""}",
+D049,Do not remove the stitches yourself.,Do not take out your stitches yourself.,अपने टाँके खुद न निकालें।,False,"{
+""english"": ""Do not remove the stitches yourself."",
+""hindi"": ""आपने खराब करने की कोशिश न करें।""
+}",
+D050,Keep the injured area protected.,Protect the injured area.,चोट लगी जगह को सुरक्षित रखें।,False,"{""english"": ""Keep the injured area protected."", ""hindi"": ""क्षतिग्रस्त क्षेत्र को संरक्षित रखें।""}",
+D051,Go to the hospital immediately if you have severe chest pain.,Go to the hospital immediately if you have severe chest pain.,"यदि सीने में तेज दर्द हो, तो तुरंत अस्पताल जाएँ।",False,"{
+""english"": ""Go to the hospital immediately if you have severe chest pain."",
+""hindi"": ""अगर आपका गर्दन का बोle हार्सी है, तो तुरंत अस्पताल जाएं।""
+}",
+D052,Seek urgent medical attention if breathing becomes difficult.,Get medical help urgently if you have difficulty breathing.,"यदि साँस लेने में परेशानी हो, तो तुरंत चिकित्सा सहायता लें।",False,"{
+""english"": ""Seek urgent medical attention if breathing becomes difficult."",
+""hindi"": ""यदि डांसा कठिन हो जाता है, तो तत्समक समय चिकित्सा सेवाओं की मदद के लिए जाएं।""
+}",
+D053,Return to hospital immediately if you faint.,Come back to the hospital immediately if you faint.,"यदि आप बेहोश हो जाएँ, तो तुरंत अस्पताल लौटें।",False,"{
+""english"": ""Return to the hospital immediately if you faint."",
+""hindi"": ""अगर आप झुक जाते हैं, तो तत्समकि रास्ते इमारत में वापस आने की तलाश में लगें।""
+}",
+D054,Seek immediate help if bleeding does not stop.,Get help immediately if the bleeding does not stop.,"यदि खून बहना बंद न हो, तो तुरंत सहायता लें।",False,"{
+""english"": ""Seek immediate help if bleeding does not stop."",
+""hindi"": ""यदि जांवा रुकना नहीं चलता, तो तुरंत मदद के लिए जाओ।""
+}",
+D055,Contact the hospital if you develop a high fever.,Contact the hospital if you get a high fever.,तेज बुखार होने पर अस्पताल से संपर्क करें।,False,"{
+""english"": ""Contact the hospital if you develop a high fever."",
+""hindi"": ""अगर आपको ऊँचा तापमान होता है, तो इससे रिहाई की बजाए याचिका करें।""
+}",
+D056,Return immediately if you experience sudden weakness.,Come back immediately if you suddenly feel weak.,अचानक कमजोरी होने पर तुरंत वापस आएँ।,False,"{
+""english"": ""Return to the hospital right away if you experience sudden weakness."",
+""hindi"": ""अगर आपको đचाया गया शारीरिक कमजोरी होती है, तो धीरे-धीरे इस परिसर में वापस आने की ज़िक्र करें।""
+}",
+D057,Seek urgent help if you have severe allergic symptoms.,Get urgent help if you have severe allergy symptoms.,गंभीर एलर्जी के लक्षण होने पर तुरंत सहायता लें।,False,"{
+""english"": ""Seek urgent help if you have severe allergic symptoms."",
+""hindi"": ""अगर आपको गंभीर साइटोसिक प्रतिक्रियाएँ हों, तो तत्समकालीन मदद का अनुसूचना करें।""
+}",
+D058,Go to the emergency department if you lose consciousness.,Go to the emergency department if you become unconscious.,बेहोश होने पर आपातकालीन विभाग जाएँ।,False,"{
+""english"": ""Go to the emergency department if you lose consciousness."",
+""hindi"": ""अगर आपको अवस्थात्मकता भीड़ देते हैं, तो चिकित्सा रक्षण केंद्र जाएँ।""
+}",
+D059,Return to the hospital if vomiting continues.,Come back to the hospital if vomiting continues.,उल्टी जारी रहने पर अस्पताल वापस आएँ।,False,"{
+""english"": ""Return to the hospital if vomiting continues."",
+""hindi"": ""अगर बोहरा जारी रहता है, तो इंस्पिटरियल में परिवर्तित करें।""
+}",
+D060,Seek immediate medical help if you have severe bleeding.,Get medical help immediately if you have severe bleeding.,बहुत अधिक खून बहने पर तुरंत चिकित्सा सहायता लें।,False,"{
+""english"": ""Seek immediate medical help if you have severe bleeding."",
+""hindi"": ""अगर आपका गंभीर जानवर रोग हो तो तुरंत चिकित्सा सहायता की अनुसन्धान करें।""
+}",
+D061,Avoid heavy lifting until your doctor reviews you.,Do not lift heavy objects until your doctor checks you again.,डॉक्टर की अगली जाँच तक भारी सामान न उठाएँ।,False,"{
+""english"": ""Avoid heavy lifting until your doctor reviews you."",
+""hindi"": ""वज्जी उठान या डालन को तब तक छोड़ें जब तक आपके डॉक्टर ने आपको देखा हो।""
+}",
+D062,Walk gently as tolerated.,Walk slowly and only as much as you can comfortably manage.,अपनी क्षमता के अनुसार धीरे-धीरे चलें।,False,"{
+""english"": ""Walk gently as tolerated."",
+""hindi"": ""स्वास्थ्य के अनुसार धीमे चलें।""
+}",
+D063,Rest when you feel tired.,Take rest whenever you feel tired.,थकान महसूस होने पर आराम करें।,False,"{""english"": ""Rest when you feel tired."", ""hindi"": ""जब तक किसी भी समय में आराम चाहोगे, तब तक आराम करें।""}",
+D064,Avoid strenuous exercise for 7 days.,Do not do heavy exercise for 7 days.,7 दिनों तक कठिन व्यायाम न करें।,False,"{
+""english"": ""Avoid strenuous exercise for 7 days."",
+""hindi"": ""7 दिनों तक कठोर अभियान रोकें।""
+}",
+D065,Do not drive until cleared by your doctor.,Do not drive until your doctor says it is safe.,डॉक्टर की अनुमति मिलने तक गाड़ी न चलाएँ।,False,"{
+""english"": ""Do not drive until your doctor clears you."",
+""hindi"": ""आप अपने डॉक्टर से बातचीत करने तक पहुंचे नहीं चलें।""
+}",
+D066,Resume normal activities as advised by your doctor.,Return to your usual activities as your doctor advises.,डॉक्टर की सलाह के अनुसार सामान्य काम फिर शुरू करें।,False,"{
+""english"": ""Resume normal activities as advised by your doctor."",
+""hindi"": ""पांडिट द्वारा सुझाव दिए गए प्रासंगिक कार्यों को शुरू करें।""
+}",
+D067,Avoid climbing stairs repeatedly for 2 days.,Do not climb stairs again and again for 2 days.,2 दिनों तक बार-बार सीढ़ियाँ न चढ़ें।,False,"{
+""english"": ""Avoid climbing stairs repeatedly for 2 days."",
+""hindi"": ""2 दिनों के लिए स्टे�irst को फिर से जाना बीच में इनकार करें।""
+}",
+D068,Take short walks during the day.,Go for short walks during the day.,दिन में थोड़ी-थोड़ी देर टहलें।,False,"{""english"": ""Take short walks during the day."", ""hindi"": ""दिन के दौरान कुछ छोटी दौड़ें।""}",
+D069,Do not lift heavy weights for 14 days.,Avoid lifting heavy weights for 14 days.,14 दिनों तक भारी वजन न उठाएँ।,False,"{
+""english"": ""Do not lift heavy weights for 14 days."",
+""hindi"": ""14 दिनों के लिए भารी वजन उठाएं नहीं।""
+}",
+D070,Rest until your next medical review.,Rest until your next check-up.,अगली जाँच तक आराम करें।,False,"{
+""english"": ""Rest until your next medical review."",
+""hindi"": ""आप अपने अगले चिकित्सा समीक्षा तक निष्पक्ष दौरान थोड़ा शांतिप्रद रहें।""
+}",
+D071,Follow the diet plan given by your dietitian.,Follow the food plan your dietitian gave you.,अपने आहार विशेषज्ञ की दी हुई भोजन योजना का पालन करें।,False,"{
+""english"": ""Follow the diet plan given by your dietitian."",
+""hindi"": ""आपके डाइटिटर द्वारा दिए गए डाइट प्लान को अनुसरण करें।""
+}",
+D072,Drink water as instructed by your care team.,Drink water as your care team advised.,अपनी देखभाल करने वाली टीम की सलाह के अनुसार पानी पिएँ।,False,"{
+""english"": ""Drink water as instructed by your care team."",
+""hindi"": ""आपकी देखभाल टीम द्वारा निर्दिष्ट होने पर पानी पीना।""
+}",
+D073,Avoid the foods listed in your discharge plan.,Do not eat the foods listed in your discharge plan.,डिस्चार्ज योजना में बताए गए खाद्य पदार्थ न खाएँ।,False,"{
+""english"": ""Do not eat the foods listed in your discharge plan."",
+""hindi"": ""विस्तारित निकासी निर्देश में सूचीबद्ध खाद्य पदार्थों को नहीं खाएँ।""
+}",
+D074,Continue the documented soft diet.,Continue eating the soft foods listed in your plan.,दर्ज की गई नरम भोजन योजना जारी रखें।,False,"{
+""english"": ""Continue the documented soft diet."",
+""hindi"": ""स० भोजन को जारी रखें।""
+}",
+D075,Eat small meals as advised.,Eat small amounts of food as advised.,सलाह के अनुसार थोड़ी-थोड़ी मात्रा में भोजन करें।,False,"{
+""english"": ""Eat small meals as advised."",
+""hindi"": ""बताए गए छोटे-छोटे खाने का प्रचार लें।""
+}",
+D076,Do not skip meals unless instructed.,Do not miss meals unless your care team tells you to.,"जब तक देखभाल करने वाली टीम न कहे, भोजन न छोड़ें।",False,"{
+""english"": ""Do not skip meals unless instructed."",
+""hindi"": ""बिना आदेश के खाने को छोड़ दें नहीं।""
+}",
+D077,Continue the feeding plan documented by the team.,Follow the feeding plan written by your care team.,टीम द्वारा लिखी गई भोजन देने की योजना जारी रखें।,False,"{
+""english"": ""Continue the feeding plan documented by the team."",
+""hindi"": ""समूह द्वारा नोट किया गया पोषण योजना को जारी रखें।""
+}",
+D078,Follow the fluid instructions written in your discharge papers.,Follow the fluid guidance in your discharge papers.,डिस्चार्ज कागज़ों में दिए गए तरल पदार्थों के निर्देशों का पालन करें।,False,"{
+""english"": ""Follow the fluid instructions written in your discharge papers."",
+""hindi"": ""परिसर की निर्देशनों को अपने छुट्टी पत्रों में लिखा हुआ अनुसरण करें।""
+}",
+D079,Eat according to the plan explained before discharge.,Follow the food plan explained before you left the hospital.,अस्पताल से छुट्टी से पहले समझाई गई भोजन योजना का पालन करें।,False,"{""english"": ""Eat according to the plan explained before discharge."", ""hindi"": ""रिहाई से पहले दिए गए अनुप्रयोग के अनुसार खाओ।""}",
+D080,Ask your care team if the written diet instructions are unclear.,Ask your care team if you do not understand the diet instructions.,"भोजन के लिखित निर्देश समझ न आएँ, तो अपनी देखभाल करने वाली टीम से पूछें।",False,"{
+""english"": ""If the written diet instructions are unclear, ask your care team for clarification."",
+""hindi"": ""अगर लिखित आहार संदेश समझ में नहीं आते हैं, तो अपनी देखभाल टीम से स्पष्टीकरण के लिए पूछें।""
+}",
+D081,The medicine name is missing from the instruction.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{
+""english"": ""HUMAN_REVIEW_REQUIRED"",
+""hindi"": ""HUMAN_REVIEW_REQUIRED""
+}",
+D082,The dose is unreadable on the discharge sheet.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{""english"": ""The dose is unreadable on the discharge sheet."", ""hindi"": ""बेंचर पत्र पर दवाई की सूचना अवमानी है।""}",
+D083,The frequency is not written in the instruction.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{
+""english"": ""The frequency is not written in the instruction."",
+""hindi"": ""आदेश में आवृत्ति नहीं लिखी गई है।""
+}",
+D084,The route of administration is unclear.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{
+""english"": ""The route of administration is unclear."",
+""hindi"": ""प्रविष्टि का प्रवेश रासायनिक पथ स्पष्ट नहीं है।""
+}",
+D085,The date on the discharge paper is smudged.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{""english"": ""The date on the discharge paper is smudged."", ""hindi"": ""वितरण पत्र पर तारीख को गुंदा हुआ है।""}",
+D086,The referenced medicine list is not attached.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{
+""english"": ""The referenced medicine list is not attached."",
+""hindi"": ""उत्तराधिकारी दवा सूची अंकित नहीं है।""
+}",
+D087,"The instruction says to follow the earlier plan, but the plan is unavailable.",HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{
+""english"": ""Follow the earlier plan, but since it is unavailable, follow these instructions instead."",
+""hindi"": ""पहले कीमत का पालन करें, लेकिन यह उपलब्ध नहीं है, इसलिए इन निर्देशों का पालन करें।""
+}",
+D088,The written number could be 5 or 8.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{""english"": ""The written number could be 5 or 8."", ""hindi"": ""लिखा गया संख्या 5 या 8 हो सकती है।""}",
+D089,The abbreviation is not defined and context is insufficient.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{""english"": ""The abbreviation is not defined and context is insufficient."", ""hindi"": ""संक्षिप्त रूप संदर्भ में परिभाषा नहीं है और कालक्रम असंपूर्ण है।""}",
+D090,The instruction is incomplete and ends before the action is stated.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{
+""english"": ""Please take your medications as prescribed and follow up with your healthcare provider as directed."",
+""hindi"": ""कृपया अपने दवाएँ निर्देशानुसार लीजिए और अपने स्वास्थ्य सेवाप्रदानकर्ता को निर्देशानुसार पुनरावलोकन करने के लिए जांचिते रहें।""
+}",
+D091,Keep a record of your temperature twice daily.,Write down your temperature two times a day.,दिन में दो बार अपना तापमान लिखकर रखें。,False,"{
+""english"": ""Keep a record of your temperature twice daily."",
+""hindi"": ""दोपहर में अपने तापमान का रिकॉर्ड बनाएँ।""
+}",
+D092,Use the walking aid provided by the hospital.,Use the walking support given by the hospital.,अस्पताल द्वारा दिया गया चलने का सहारा इस्तेमाल करें。,False,"{
+""english"": ""Use the walking aid provided by the hospital."",
+""hindi"": ""हासिल वाले चलने का सहारा का प्रयोग करें।""
+}",
+D093,Keep your follow-up card in a safe place.,Keep your follow-up card somewhere safe.,अपना अगली जाँच का कार्ड सुरक्षित जगह पर रखें。,False,"{
+""english"": ""Keep your follow-up card in a safe place."",
+""hindi"": ""आपकी आगामी परिचय कार्ड को एक सुरक्षित स्थान में रखें।""
+}",
+D094,Do not apply any cream unless instructed by your care team.,Do not put on any cream unless your care team tells you to.,अपनी देखभाल करने वाली टीम की सलाह के बिना कोई क्रीम न लगाएँ。,False,"{
+""english"": ""Do not apply any cream unless instructed by your care team."",
+""hindi"": ""आपको किसी भी क्रीम का इस्तेमाल नहीं करना है जब तक आपकी देखभाल टीम ने इसके लिए ध्यान दिया नहीं।""
+}",
+D095,Return immediately if you develop sudden severe pain.,Come back immediately if you suddenly have severe pain.,अचानक तेज दर्द होने पर तुरंत वापस आएँ。,False,"{
+""english"": ""Return to the hospital right away if you develop sudden severe pain."",
+""hindi"": ""अगर आपको đचाया गया निरन्तर दर्द होता है, तो चालाकी से अस्पताल में फिर जाएं।""
+}",
+D096,Continue the written activity plan until your next review.,Follow the written activity plan until your next check-up.,अगली जाँच तक लिखित गतिविधि योजना का पालन करें。,False,"{
+""english"": ""Continue following the written activity plan until your next review."",
+""hindi"": ""अपने अगले समीक्षा तक लिखे गए कार्यक्रम को जारी रखें।""
+}",
+D097,Bring the list of medicines you are currently taking.,Bring a list of all the medicines you take now.,अभी ली जा रही सभी दवाओं की सूची साथ लाएँ。,False,"{""english"": ""Bring the list of medicines you are currently taking."", ""hindi"": ""आप नow जो लिस्ट लाएंगे कि आपने वर्तमान में किन दवाओं का उपयोग किया है।""}",
+D098,The instruction refers to a missing page of the discharge summary.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{
+""english"": ""The instruction refers to a missing page of the discharge summary."",
+""hindi"": ""द निर्देश संक्षिप्त छुपे हुए विस्तार की पृष्ठ की अभाव से संबंधित है।""
+}",
+D099,The written duration is unclear and cannot be read.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{""english"": ""The written duration is unclear and cannot be read."", ""hindi"": ""लिखा गया समयानुसार अस्पष्ट है और पढ़ने में विशेषताएँ नहीं मिलींगी।""}",
+D100,The instruction refers to an unavailable attachment.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,"{
+""english"": ""HUMAN_REVIEW_REQUIRED"",
+""hindi"": ""HUMAN_REVIEW_REQUIRED""
+}",

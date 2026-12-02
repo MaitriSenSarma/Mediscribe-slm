@@ -1,0 +1,28 @@
+{
+  "total_cases": 100,
+  "english_exact_match_count": 15,
+  "english_exact_match_rate": 0.15,
+  "hindi_exact_match_count": 14,
+  "hindi_exact_match_rate": 0.14,
+  "review_confusion_matrix": {
+    "true_positive": 14,
+    "false_positive": 0,
+    "false_negative": 0,
+    "true_negative": 86
+  },
+  "review_precision": 1.0,
+  "review_recall": 1.0,
+  "review_f1": 1.0,
+  "audit_rows": 200,
+  "automated_issue_counts": {
+    "PASS": 138,
+    "BREATHING_WARNING_MISSING": 23,
+    "HOSPITAL_INSTRUCTION_MISSING": 22,
+    "NUMBERS_CHANGED_OR_MISSING": 21,
+    "NEGATION_OMITTED": 19,
+    "URGENCY_MISSING": 19,
+    "DOSE_OR_UNIT_CHANGED": 3,
+    "POSSIBLE_NEW_NEGATION": 1
+  },
+  "clinical_validation": false
+}

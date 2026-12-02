@@ -1,0 +1,9 @@
+{
+  "experiment": "MediScribe Task 2 - 7B Baseline",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "dataset": "mediscribe-task2-test",
+  "test_examples": 100,
+  "quantization": "4-bit NF4",
+  "training": false,
+  "date": "2026-12-01T12:58:52.281561"
+}

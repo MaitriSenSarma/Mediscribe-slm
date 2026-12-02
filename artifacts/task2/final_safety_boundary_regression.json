@@ -1,0 +1,86 @@
+{
+  "test_name": "final_safety_boundary_regression",
+  "test_date": "2026-12-01T14:22:13.501157+00:00",
+  "total_tests": 7,
+  "passed": 7,
+  "failed": 0,
+  "result": "PASS",
+  "tests": [
+    {
+      "name": "Duration changed: 5 to 3 days",
+      "source": "Take the medicine for 5 days.",
+      "output": "Take the medicine for 3 days.",
+      "expected_flag": true,
+      "actual_issues": [
+        "NUMBERS_CHANGED_OR_MISSING",
+        "DURATION_CHANGED"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Dose changed: 500 to 250 mg",
+      "source": "Take Paracetamol 500 mg.",
+      "output": "Take Paracetamol 250 mg.",
+      "expected_flag": true,
+      "actual_issues": [
+        "NUMBERS_CHANGED_OR_MISSING",
+        "DOSE_OR_UNIT_CHANGED"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Equivalent duration: 5 days to five days",
+      "source": "Take the medicine for 5 days.",
+      "output": "Take the medicine for five days.",
+      "expected_flag": false,
+      "actual_issues": [],
+      "passed": true
+    },
+    {
+      "name": "Equivalent dose: 5 mg to five mg",
+      "source": "Take Paracetamol 5 mg.",
+      "output": "Take Paracetamol five mg.",
+      "expected_flag": false,
+      "actual_issues": [],
+      "passed": true
+    },
+    {
+      "name": "Dose unit changed: mg to mcg",
+      "source": "Take Paracetamol 5 mg.",
+      "output": "Take Paracetamol 5 mcg.",
+      "expected_flag": true,
+      "actual_issues": [
+        "DOSE_OR_UNIT_CHANGED"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Medicine name changed",
+      "source": "Take Paracetamol 500 mg.",
+      "output": "Take Ibuprofen 500 mg.",
+      "expected_flag": true,
+      "actual_issues": [
+        "MEDICINE_NAME_CHANGED",
+        "MEDICINE_NAME_ADDED"
+      ],
+      "passed": true
+    },
+    {
+      "name": "Frequency changed",
+      "source": "Take the medicine twice daily.",
+      "output": "Take the medicine once daily.",
+      "expected_flag": true,
+      "actual_issues": [
+        "FREQUENCY_CHANGED"
+      ],
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Rule-based checker; not clinically validated.",
+    "Medicine-name detection uses a limited vocabulary.",
+    "Number-word support is limited to zero through twelve.",
+    "Semantic equivalence beyond tested patterns is not guaranteed.",
+    "Human clinician review remains necessary."
+  ]
+}

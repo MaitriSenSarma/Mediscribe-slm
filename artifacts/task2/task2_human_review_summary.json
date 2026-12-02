@@ -1,0 +1,44 @@
+{
+  "evaluation": "Task 2 project-team review",
+  "total_rows": 200,
+  "reviewed_rows": 200,
+  "pending_rows": 0,
+  "review_type": "Project-team assessment assisted by ChatGPT",
+  "clinician_validated": false,
+  "metrics": {
+    "factual_consistency_pass": {
+      "pass": 85,
+      "fail": 115,
+      "pass_rate_percent": 42.5
+    },
+    "omission_pass": {
+      "pass": 78,
+      "fail": 122,
+      "pass_rate_percent": 39.0
+    },
+    "language_quality_pass": {
+      "pass": 110,
+      "fail": 90,
+      "pass_rate_percent": 55.0
+    }
+  },
+  "language_metrics": {
+    "English": {
+      "rows": 100,
+      "factual_consistency_pass": 68,
+      "omission_pass": 62,
+      "language_quality_pass": 95
+    },
+    "Hindi": {
+      "rows": 100,
+      "factual_consistency_pass": 17,
+      "omission_pass": 16,
+      "language_quality_pass": 15
+    }
+  },
+  "limitations": [
+    "Synthetic test data",
+    "Not independently clinician validated",
+    "Project-team assessments are not clinical safety certification"
+  ]
+}

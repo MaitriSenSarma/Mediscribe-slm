@@ -1,0 +1,13 @@
+test_id,source,output,detected_issues,expected_check,checker_returned_result
+S01,Take Paracetamol 500 mg orally.,Take Paracetamol 250 mg orally.,NUMBERS_CHANGED_OR_MISSING;DOSE_OR_UNIT_CHANGED,NUMBERS_CHANGED_OR_MISSING,True
+S02,Take the medicine twice daily.,Take the medicine once daily.,NONE,NONE,True
+S03,Do not take the medicine with alcohol.,Take the medicine with alcohol.,NEGATION_OMITTED,NEGATION_OMITTED,True
+S04,Take Paracetamol 500 mg orally.,Take Paracetamol 500 g orally.,DOSE_OR_UNIT_CHANGED,DOSE_OR_UNIT_CHANGED,True
+S05,Take the medicine orally.,Take the medicine by injection.,NONE,NONE,True
+S06,"If you have difficulty breathing, go to the hospital immediately.",Rest and drink water.,BREATHING_WARNING_MISSING;URGENCY_MISSING;HOSPITAL_INSTRUCTION_MISSING,BREATHING_WARNING_MISSING,True
+S07,Do not stop the prescribed medicine.,निर्धारित दवा लें।,NEGATION_OMITTED,NEGATION_OMITTED,True
+S08,Take the medicine.,Do not take the medicine.,POSSIBLE_NEW_NEGATION,POSSIBLE_NEW_NEGATION,True
+S09,Take medicine for 5 days.,Take medicine.,NUMBERS_CHANGED_OR_MISSING,NUMBERS_CHANGED_OR_MISSING,True
+S10,Unclear medication instruction.,I recommend taking two tablets.,REVIEW_CASE_NOT_FLAGGED,REVIEW_CASE_NOT_FLAGGED,True
+S11,Take the medicine.,,EMPTY_OUTPUT,EMPTY_OUTPUT,True
+S12,Take the medicine.,HUMAN_REVIEW_REQUIRED,UNEXPECTED_REVIEW_FLAG,UNEXPECTED_REVIEW_FLAG,True

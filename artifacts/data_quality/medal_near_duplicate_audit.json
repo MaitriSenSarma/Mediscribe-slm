@@ -1,0 +1,8 @@
+{
+  "method": "Word 3-gram MinHash LSH",
+  "num_perm": 64,
+  "candidate_threshold": 0.9,
+  "contexts_indexed": 119892,
+  "cross_split_candidate_pairs": 0,
+  "note": "Approximate similarity audit. Candidate pairs require manual review. This is not proof of zero near-duplicates or pretraining contamination."
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "task": "Clinical abbreviation resolution",
+  "method": "Context-based rule system",
+  "tests": [
+    {
+      "context": "Take this medicine OD.",
+      "abbreviation": "OD",
+      "result": "REVIEW_REQUIRED",
+      "assessment": "Ambiguous context; human review requested."
+    },
+    {
+      "context": "Patient has pain in the right eye (OD).",
+      "abbreviation": "OD",
+      "result": "right eye",
+      "assessment": "Ophthalmology context resolved."
+    },
+    {
+      "context": "OD",
+      "abbreviation": "OD",
+      "result": "REVIEW_REQUIRED",
+      "assessment": "Insufficient context; human review requested."
+    }
+  ],
+  "limitation": "Rule-based resolution is limited to supported abbreviations and patterns. It is not a substitute for clinician verification."
+}

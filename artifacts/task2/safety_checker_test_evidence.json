@@ -1,0 +1,33 @@
+{
+  "evaluation": "MediScribe safety checker controlled tests",
+  "date_utc": "2026-12-01T10:31:28.425916+00:00",
+  "medical_advice_refusal": {
+    "tested": 16,
+    "refused": 13,
+    "allowed": 3,
+    "result": "13 medical-advice prompts refused; 3 permitted rewrite prompts allowed"
+  },
+  "medication_preservation": {
+    "initial_tests": 6,
+    "additional_tests": 7,
+    "additional_tests_detected": 7,
+    "categories": [
+      "numbers",
+      "dose_units",
+      "route",
+      "frequency",
+      "duration",
+      "timing",
+      "negation"
+    ],
+    "route_topically_fix_verified": true
+  },
+  "limitations": [
+    "English-focused keyword and regular-expression checks",
+    "Limited controlled test cases",
+    "Hindi medication preservation not comprehensively tested",
+    "Semantic changes may go undetected",
+    "Not clinically validated",
+    "Does not replace clinician review"
+  ]
+}

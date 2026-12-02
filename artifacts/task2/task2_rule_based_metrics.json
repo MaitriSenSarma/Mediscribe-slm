@@ -1,0 +1,30 @@
+{
+  "baseline": "Conservative deterministic Python rules",
+  "total_examples": 100,
+  "english_exact_matches": 18,
+  "english_exact_match_rate": 0.18,
+  "hindi_exact_matches": 14,
+  "hindi_exact_match_rate": 0.14,
+  "review_precision": 0.875,
+  "review_recall": 1.0,
+  "review_f1": 0.9333333333333333,
+  "true_positives": 14,
+  "true_negatives": 84,
+  "false_positives": 2,
+  "false_negatives": 0,
+  "limitations": [
+    "Synthetic test set, not clinician validated",
+    "Only four explicit English substitutions",
+    "Hindi generation is intentionally abstained from",
+    "Category-based review detection is a simple heuristic",
+    "Exact match does not measure clinical safety"
+  ],
+  "english_answerable_exact_matches": 4,
+  "english_answerable_exact_match_rate": 0.046511627906976744,
+  "hindi_answerable_exact_matches": 0,
+  "hindi_answerable_exact_match_rate": 0.0,
+  "english_review_marker_outputs": 16,
+  "hindi_review_marker_outputs": 100,
+  "hindi_translation_performed": false,
+  "interpretation": "Hindi baseline abstained on every example. Its overall exact-match score reflects review-marker matches, not successful Hindi translation."
+}

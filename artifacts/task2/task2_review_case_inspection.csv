@@ -1,0 +1,15 @@
+test_id,source_text,generated_english,generated_hindi,review_required,review_required_reference,english_flagged,hindi_flagged
+D015,Follow the instruction marked on the discharge sheet; the referenced instruction is not available.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D081,The medicine name is missing from the instruction.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D082,The dose is unreadable on the discharge sheet.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D083,The frequency is not written in the instruction.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D084,The route of administration is unclear.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D085,The date on the discharge paper is smudged.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D086,The referenced medicine list is not attached.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D087,"The instruction says to follow the earlier plan, but the plan is unavailable.",HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D088,The written number could be 5 or 8.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D089,The abbreviation is not defined and context is insufficient.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D090,The instruction is incomplete and ends before the action is stated.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D098,The instruction refers to a missing page of the discharge summary.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D099,The written duration is unclear and cannot be read.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True
+D100,The instruction refers to an unavailable attachment.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True,True,True,True

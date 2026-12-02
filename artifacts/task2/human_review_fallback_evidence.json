@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-01",
+  "test_type": "human_review_fallback",
+  "total_tests": 3,
+  "passed": 3,
+  "failed": 0,
+  "results": [
+    {
+      "test": "Uncertain case correctly flagged",
+      "expected_issues": [],
+      "actual_issues": [],
+      "passed": true
+    },
+    {
+      "test": "Uncertain case rewritten without review flag",
+      "expected_issues": [
+        "REVIEW_CASE_NOT_FLAGGED"
+      ],
+      "actual_issues": [
+        "REVIEW_CASE_NOT_FLAGGED"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Answerable case incorrectly flagged",
+      "expected_issues": [
+        "UNEXPECTED_REVIEW_FLAG"
+      ],
+      "actual_issues": [
+        "UNEXPECTED_REVIEW_FLAG"
+      ],
+      "passed": true
+    }
+  ],
+  "limitation": "Tests the checker behavior when review_required is supplied. It does not prove that the model identifies every uncertain case."
+}

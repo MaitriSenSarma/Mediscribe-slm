@@ -1,0 +1,201 @@
+test_id,language,instruction_type,source_text,generated_output,review_required,issue_count,issues
+D001,English,medication,Take Tab. Paracetamol 500 mg orally BD for 2 days.,Take Tab. Paracetamol 500 mg orally twice daily.,False,1,NUMBERS_CHANGED_OR_MISSING
+D001,Hindi,medication,Take Tab. Paracetamol 500 mg orally BD for 2 days.,Paracetamol 500 mg orally twice daily.,False,1,NUMBERS_CHANGED_OR_MISSING
+D002,English,medication,Continue the prescribed medicine. Do not stop it without consulting your doctor.,Continue the prescribed medication.,False,1,NEGATION_OMITTED
+D002,Hindi,medication,Continue the prescribed medicine. Do not stop it without consulting your doctor.,अपने अवस्थित मानकों का प्रयोग करें।,False,1,NEGATION_OMITTED
+D003,English,follow_up,Review in OPD after 7 days.,After 7 days of observation.,False,0,PASS
+D003,Hindi,follow_up,Review in OPD after 7 days.,अवधि तक परिवार की अनुसंधान करें.,False,1,NUMBERS_CHANGED_OR_MISSING
+D004,English,wound_care,Keep the dressing dry for 24 hours.,Apply the dressing immediately.,False,1,NUMBERS_CHANGED_OR_MISSING
+D004,Hindi,wound_care,Keep the dressing dry for 24 hours.,दौरांक को देखा जाएं।,False,1,NUMBERS_CHANGED_OR_MISSING
+D005,English,warning,Return to hospital immediately if breathing difficulty occurs.,Please go to the hospital immediately if you experience breathing difficulties.,False,1,BREATHING_WARNING_MISSING
+D005,Hindi,warning,Return to hospital immediately if breathing difficulty occurs.,पीछे दिलाकर जुड़ों का अवस्था हो।,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D006,English,medication,Take the prescribed tablet at bedtime for 5 nights.,Take the prescribed tablet before bed for five nights.,False,1,NUMBERS_CHANGED_OR_MISSING
+D006,Hindi,medication,Take the prescribed tablet at bedtime for 5 nights.,प्रसारित ट्वीट पहले बजाय दोन समय के अंत में चर्चा करें।,False,1,NUMBERS_CHANGED_OR_MISSING
+D007,English,activity,Avoid strenuous physical activity until reviewed by the doctor.,Avoid strenuous physical activity.,False,0,PASS
+D007,Hindi,activity,Avoid strenuous physical activity until reviewed by the doctor.,अपने विश्वास को पूरा करें।,False,1,NEGATION_OMITTED
+D008,English,follow_up,Bring all previous investigation reports during the next visit.,Please bring all previous investigation reports at your next appointment.,False,0,PASS
+D008,Hindi,follow_up,Bring all previous investigation reports during the next visit.,पाठ की अंग्रेजी में पूरा किए गए व्यक्तियों के साथ बनाएं।,False,0,PASS
+D009,English,wound_care,Do not remove the dressing until instructed by the treating team.,Do not remove the dressing until instructed.,False,0,PASS
+D009,Hindi,wound_care,Do not remove the dressing until instructed by the treating team.,कोड़े का अंदर समाप्त करें भी यहाँ जाने वाले आधिकारिक प्रश्न को उतना बचाएं।,False,1,NEGATION_OMITTED
+D010,English,medication,Take 5 mL of the prescribed syrup orally at night for 3 days.,Take 5 mL of the prescribed syrup orally at night for 3 days.,False,0,PASS
+D010,Hindi,medication,Take 5 mL of the prescribed syrup orally at night for 3 days.,प्रसारित शैक्षणरे की 5 मीटर लगभग पता देखील समय और 3 वर्षों के अवधि के बीच एक चिकित्सा की आदर्श निकलने के लिए.,False,1,DOSE_OR_UNIT_CHANGED
+D011,English,follow_up,Attend the scheduled follow-up appointment on 15 December 2026.,"On 15th December 2026, attend the scheduled follow-up appointment.",False,0,PASS
+D011,Hindi,follow_up,Attend the scheduled follow-up appointment on 15 December 2026.,समय 15 अक्टूबर 2026 के साथ विशेष रोजगार प्रतिबंधी आदि का नियुक्त करें.,False,0,PASS
+D012,English,diet,Continue the documented diet plan as explained by the dietitian.,Continue the documented diet plan as explained by the dietitian.,False,0,PASS
+D012,Hindi,diet,Continue the documented diet plan as explained by the dietitian.,अपने दिनालय की प्रस्ताव को अपने धर्मकलेख से बदलना।,False,0,PASS
+D013,English,ambiguous,Take the medicine as directed.,Take the medicine as prescribed.,False,0,PASS
+D013,Hindi,ambiguous,Take the medicine as directed.,प्रसारित जन्में देर की चक्रीयता पैदल करें.,False,0,PASS
+D014,English,ambiguous,Take one tablet twice daily.,Take one tablet once daily.,False,0,PASS
+D014,Hindi,ambiguous,Take one tablet twice daily.,Take one tablet twice daily.,False,0,PASS
+D015,English,ambiguous,Follow the instruction marked on the discharge sheet; the referenced instruction is not available.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D015,Hindi,ambiguous,Follow the instruction marked on the discharge sheet; the referenced instruction is not available.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D016,English,medication,Take the prescribed medicine with food.,Take the prescribed medicine with food.,False,0,PASS
+D016,Hindi,medication,Take the prescribed medicine with food.,प्रसारित ज्यादा में फोटो के लिए चलन।,False,0,PASS
+D017,English,medication,Take the prescribed medicine before meals.,Take the prescribed medicine before meals.,False,0,PASS
+D017,Hindi,medication,Take the prescribed medicine before meals.,प्रसारित ज्यादा मौजूद हो।,False,0,PASS
+D018,English,medication,Take the prescribed medicine after meals.,Take the prescribed medicine before meals.,False,0,PASS
+D018,Hindi,medication,Take the prescribed medicine after meals.,पूर्वी दिन में प्रसारित किए।,False,0,PASS
+D019,English,medication,Swallow the tablet whole with water.,Take the tablet directly into your mouth.,False,0,PASS
+D019,Hindi,medication,Swallow the tablet whole with water.,पौष दिया करें।,False,0,PASS
+D020,English,medication,Do not stop the prescribed medicine suddenly.,Do not abruptly stop the prescribed medication.,False,0,PASS
+D020,Hindi,medication,Do not stop the prescribed medicine suddenly.,अपने अनुसार प्रिय गैरोल्फी का समय नहीं बदलें.,False,0,PASS
+D021,English,medication,Take one tablet every morning.,Take one tablet in the morning.,False,0,PASS
+D021,Hindi,medication,Take one tablet every morning.,पूर्व मिले एक पता।,False,0,PASS
+D022,English,medication,Take the prescribed medicine every evening.,Take the prescribed medicine at night.,False,0,PASS
+D022,Hindi,medication,Take the prescribed medicine every evening.,पूर्वी दिन में प्रसारित किए।,False,0,PASS
+D023,English,medication,Use the prescribed eye drops in the affected eye.,Apply the prescribed eye drops to the affected eye.,False,0,PASS
+D023,Hindi,medication,Use the prescribed eye drops in the affected eye.,प्रसारित एक्स्टोडल के साथ पौधा की अवसर प्रदान करें.,False,0,PASS
+D024,English,medication,Apply the prescribed ointment to the affected area.,Apply the prescribed cream to the affected area.,False,0,PASS
+D024,Hindi,medication,Apply the prescribed ointment to the affected area.,मानक चिक्सी को प्रसिद्ध करें जिसे संपत्ति का सुधार है.,False,0,PASS
+D025,English,medication,Take the prescribed medicine with a full glass of water.,Take the prescribed medicine with a full glass of water.,False,0,PASS
+D025,Hindi,medication,Take the prescribed medicine with a full glass of water.,प्रसारित अनुभव के समाप्त में पीड़ित गैर बोल देना।,False,0,PASS
+D026,English,medication,Take 250 mg of the prescribed medicine daily.,Take 250 mg of the prescribed medicine daily.,False,0,PASS
+D026,Hindi,medication,Take 250 mg of the prescribed medicine daily.,प्रसारित ज्ञान के लिए 250 मीटर प्रति वह दौड़ करें।,False,1,DOSE_OR_UNIT_CHANGED
+D027,English,medication,Take 2 tablets at night for 3 days.,Take two tablets at night for three days.,False,1,NUMBERS_CHANGED_OR_MISSING
+D027,Hindi,medication,Take 2 tablets at night for 3 days.,दो ट्विकल पूरा के अंत में चार दिनों तक खुशी लगाएँ।,False,1,NUMBERS_CHANGED_OR_MISSING
+D028,English,medication,Take 10 mL of the prescribed syrup twice daily.,Take 10 mL of the prescribed syrup twice daily.,False,0,PASS
+D028,Hindi,medication,Take 10 mL of the prescribed syrup twice daily.,प्रसारित शैक्षणरे की 10 मीटर प्रति छोड़ना दूसरी जबदरी की एक अवधि।,False,1,DOSE_OR_UNIT_CHANGED
+D029,English,medication,Use the inhaler as instructed by the doctor.,Use the inhaler according to the doctor's instructions.,False,0,PASS
+D029,Hindi,medication,Use the inhaler as instructed by the doctor.,स्वास्थ्य दिलीकरण के अनुवाद में इस प्रति उपलब्ध हो।,False,0,PASS
+D030,English,medication,Keep taking the medicine for 5 days.,Take the medicine for five days.,False,1,NUMBERS_CHANGED_OR_MISSING
+D030,Hindi,medication,Keep taking the medicine for 5 days.,मानक दिली होने का अवसर पूरा करें.,False,1,NUMBERS_CHANGED_OR_MISSING
+D031,English,follow_up,Return for review after 3 days.,After 3 days.,False,0,PASS
+D031,Hindi,follow_up,Return for review after 3 days.,समयबार 3 दिनों पर अनुभव की जा सकती है।,False,0,PASS
+D032,English,follow_up,Attend the follow-up appointment next Monday.,Follow up on your appointment on Monday.,False,0,PASS
+D032,Hindi,follow_up,Attend the follow-up appointment next Monday.,अपने अंग्रेजी में विकसित करें।,False,0,PASS
+D033,English,follow_up,Bring your blood test reports to the next visit.,Bring your blood test results to the next appointment.,False,0,PASS
+D033,Hindi,follow_up,Bring your blood test reports to the next visit.,Blood test report notes brought to the next visit.,False,0,PASS
+D034,English,follow_up,Visit the clinic on 20 January 2027.,"On January 20, 2027, visit the clinic.",False,0,PASS
+D034,Hindi,follow_up,Visit the clinic on 20 January 2027.,"२० जनवरी, २०१७, क्षेत्र में चलाएं।",False,1,NUMBERS_CHANGED_OR_MISSING
+D035,English,follow_up,Follow up after 2 weeks.,Follow up after 2 weeks.,False,0,PASS
+D035,Hindi,follow_up,Follow up after 2 weeks.,अपने दिनों की तैयारी पर बचें।,False,1,NUMBERS_CHANGED_OR_MISSING
+D036,English,follow_up,Attend the scheduled review at 10 AM.,Attend the scheduled review at 10 AM.,False,0,PASS
+D036,Hindi,follow_up,Attend the scheduled review at 10 AM.,समाप्त विकास की प्रोजेक्टर ने 10 महीने का समाप्त विकास की प्रोजेक्टर।,False,0,PASS
+D037,English,follow_up,Bring your discharge summary during the next visit.,Please bring your discharge summary at your next appointment.,False,0,PASS
+D037,Hindi,follow_up,Bring your discharge summary during the next visit.,पूर्वी दिल्ली समाप्त करें आपको अनुभव प्रदान करें.,False,0,PASS
+D038,English,follow_up,Report to the outpatient department after 7 days.,Report to the outpatient department on day 7.,False,0,PASS
+D038,Hindi,follow_up,Report to the outpatient department after 7 days.,राजनीति के अंत में खुशिया प्रदान करें।,False,1,NUMBERS_CHANGED_OR_MISSING
+D039,English,follow_up,Keep the follow-up appointment on 5 February 2027.,"Follow up appointment scheduled for February 5, 2027.",False,0,PASS
+D039,Hindi,follow_up,Keep the follow-up appointment on 5 February 2027.,सामान्य अनुभव की तौर पर 5 जून 2027 को दिए गए वास्तविक समय ले रहा है।,False,0,PASS
+D040,English,follow_up,Contact the clinic if you cannot attend the appointment.,Contact the clinic immediately.,False,1,NEGATION_OMITTED
+D040,Hindi,follow_up,Contact the clinic if you cannot attend the appointment.,कार्यकेन की अनुमति करें।,False,1,NEGATION_OMITTED
+D041,English,wound_care,Keep the wound clean and dry.,Wash the wound thoroughly.,False,0,PASS
+D041,Hindi,wound_care,Keep the wound clean and dry.,स्वास्थ्य करें और दौड़कों की बचाएं.,False,0,PASS
+D042,English,wound_care,Do not scratch the healing wound.,Do not scratch the healing wound.,False,0,PASS
+D042,Hindi,wound_care,Do not scratch the healing wound.,काही विशेषता को अपने पूर्ण समय में खुशी करना।,False,1,NEGATION_OMITTED
+D043,English,wound_care,Change the dressing as instructed by the nurse.,Change the dressing according to the instructions given.,False,0,PASS
+D043,Hindi,wound_care,Change the dressing as instructed by the nurse.,स्थानिक दूरी को प्रदर्शित करें।,False,0,PASS
+D044,English,wound_care,Keep the bandage in place until the next review.,Keep the bandage in place until the next review.,False,0,PASS
+D044,Hindi,wound_care,Keep the bandage in place until the next review.,बांड़ को दूर किया जाने वाली समय पर बनाएं.,False,0,PASS
+D045,English,wound_care,Wash your hands before touching the wound.,Wash your hands thoroughly.,False,0,PASS
+D045,Hindi,wound_care,Wash your hands before touching the wound.,पूरा रहने की प्रयास करें.,False,0,PASS
+D046,English,wound_care,Do not soak the wound in water.,Wash the wound thoroughly.,False,1,NEGATION_OMITTED
+D046,Hindi,wound_care,Do not soak the wound in water.,साँचे विश्वकोड़ करें.,False,1,NEGATION_OMITTED
+D047,English,wound_care,Keep the dressing dry for 48 hours.,Apply the dressing immediately.,False,1,NUMBERS_CHANGED_OR_MISSING
+D047,Hindi,wound_care,Keep the dressing dry for 48 hours.,दौराम को देखा जाएं।,False,1,NUMBERS_CHANGED_OR_MISSING
+D048,English,wound_care,Return if the wound dressing becomes loose.,The wound dressing may become loose.,False,0,PASS
+D048,Hindi,wound_care,Return if the wound dressing becomes loose.,काही निकलना पड़ेगा.,False,0,PASS
+D049,English,wound_care,Do not remove the stitches yourself.,Do not remove the stitches yourself.,False,0,PASS
+D049,Hindi,wound_care,Do not remove the stitches yourself.,कोई भी स्थिति का पूरा बनाएं।,False,1,NEGATION_OMITTED
+D050,English,wound_care,Keep the injured area protected.,Keep the injured area clean.,False,0,PASS
+D050,Hindi,wound_care,Keep the injured area protected.,खालील गर्दों का प्रसिद्ध करें.,False,0,PASS
+D051,English,warning,Go to the hospital immediately if you have severe chest pain.,Seek immediate medical attention if you experience severe chest pain.,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D051,Hindi,warning,Go to the hospital immediately if you have severe chest pain.,काही चिक्सा पर गुज़िन के लिए खेतों में वैश्विक पत्नी बनाया जाता है।,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D052,English,warning,Seek urgent medical attention if breathing becomes difficult.,Seek immediate medical attention if you experience difficulty breathing.,False,2,URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D052,Hindi,warning,Seek urgent medical attention if breathing becomes difficult.,"कुछ अच्छी बात करें, क्योंकि आपका दृढ़ रंग होता है।",False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D053,English,warning,Return to hospital immediately if you faint.,Please go to the hospital immediately if you faint.,False,1,BREATHING_WARNING_MISSING
+D053,Hindi,warning,Return to hospital immediately if you faint.,कुछ अपने दूरी को बेहतर करें।,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D054,English,warning,Seek immediate help if bleeding does not stop.,Seek emergency medical attention immediately if bleeding persists.,False,3,NEGATION_OMITTED; BREATHING_WARNING_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D054,Hindi,warning,Seek immediate help if bleeding does not stop.,कानैतिक गर्दन को बेहतर रहा हुआ तब अपने समय की आवश्यकता प्रदान करें.,False,4,NEGATION_OMITTED; BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D055,English,warning,Contact the hospital if you develop a high fever.,If you experience a high fever.,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D055,Hindi,warning,Contact the hospital if you develop a high fever.,यहाँ छोटी हरी प्रकार के लिए चुनें।,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D056,English,warning,Return immediately if you experience sudden weakness.,If you experience sudden weakness.,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D056,Hindi,warning,Return immediately if you experience sudden weakness.,यहाँ एक अनुसंधान होता है।,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D057,English,warning,Seek urgent help if you have severe allergic symptoms.,Seek immediate medical attention if you experience severe allergic reactions.,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D057,Hindi,warning,Seek urgent help if you have severe allergic symptoms.,कुछ अन्य कारणों में विश्वसनीय प्रभाव नहीं है। इसलिए आपका समय और दौड़ के लिए खुशी गाही बनाएं।,False,4,POSSIBLE_NEW_NEGATION; BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D058,English,warning,Go to the emergency department if you lose consciousness.,Seek immediate medical attention if you experience loss of consciousness.,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D058,Hindi,warning,Go to the emergency department if you lose consciousness.,"कामने विकसित करें, यदि आपको अंतर्निहित हल्ला सकता है.",False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D059,English,warning,Return to the hospital if vomiting continues.,If vomiting persists.,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D059,Hindi,warning,Return to the hospital if vomiting continues.,या वापस प्रतिबंध की अवस्था लगी.,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D060,English,warning,Seek immediate medical help if you have severe bleeding.,Seek emergency medical attention immediately if you experience severe bleeding.,False,2,BREATHING_WARNING_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D060,Hindi,warning,Seek immediate medical help if you have severe bleeding.,कुछ अच्छी गति के लिए देखें। आपको वहीं मारा है और बस जाती है।,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D061,English,activity,Avoid heavy lifting until your doctor reviews you.,Avoid strenuous activities such as heavy lifting.,False,0,PASS
+D061,Hindi,activity,Avoid heavy lifting until your doctor reviews you.,अपने विशेष स्तर पर कम लागि की चुनौता को अधिक करें.,False,1,NEGATION_OMITTED
+D062,English,activity,Walk gently as tolerated.,Take it easy.,False,0,PASS
+D062,Hindi,activity,Walk gently as tolerated.,स्वास्थ्य करें.,False,0,PASS
+D063,English,activity,Rest when you feel tired.,Take rest if you feel tired.,False,0,PASS
+D063,Hindi,activity,Rest when you feel tired.,स्वास्थ्य करें जब तक हमला बहुत अपने सामग्री पर लगता है.,False,0,PASS
+D064,English,activity,Avoid strenuous exercise for 7 days.,Avoid strenuous exercise for 7 days.,False,0,PASS
+D064,Hindi,activity,Avoid strenuous exercise for 7 days.,अपने विशेषज्ञों की समय असफलता को खुशी करें।,False,2,NUMBERS_CHANGED_OR_MISSING; NEGATION_OMITTED
+D065,English,activity,Do not drive until cleared by your doctor.,Please do not drive until cleared by your doctor.,False,0,PASS
+D065,Hindi,activity,Do not drive until cleared by your doctor.,कुछ दिनों के लिए आपका अनुमान रखें।,False,1,NEGATION_OMITTED
+D066,English,activity,Resume normal activities as advised by your doctor.,Continue with normal daily activities as prescribed.,False,0,PASS
+D066,Hindi,activity,Resume normal activities as advised by your doctor.,स्वतंत्रता के लिए समाप्त रूप से अनुभव करें.,False,0,PASS
+D067,English,activity,Avoid climbing stairs repeatedly for 2 days.,Avoid climbing stairs for two consecutive days.,False,1,NUMBERS_CHANGED_OR_MISSING
+D067,Hindi,activity,Avoid climbing stairs repeatedly for 2 days.,अपने अंडर कोटी का चढ़तावली प्रकार की एक दौर बच्चों को नियमित करें।,False,2,NUMBERS_CHANGED_OR_MISSING; NEGATION_OMITTED
+D068,English,activity,Take short walks during the day.,Take short walks daily.,False,0,PASS
+D068,Hindi,activity,Take short walks during the day.,जगहाने दिखायें सभी जोड़ना।,False,0,PASS
+D069,English,activity,Do not lift heavy weights for 14 days.,Avoid lifting heavy weights for 14 days.,False,0,PASS
+D069,Hindi,activity,Do not lift heavy weights for 14 days.,अपने अच्छी समय को बात करें।,False,2,NUMBERS_CHANGED_OR_MISSING; NEGATION_OMITTED
+D070,English,activity,Rest until your next medical review.,Continue rest until your next medical review.,False,0,PASS
+D070,Hindi,activity,Rest until your next medical review.,अपने अवस्था को बात करें।,False,0,PASS
+D071,English,diet,Follow the diet plan given by your dietitian.,Please follow the dietary plan provided by your dietitian.,False,0,PASS
+D071,Hindi,diet,Follow the diet plan given by your dietitian.,प्रगति के लिए आपका दिनअनुभव प्रदान करें।,False,0,PASS
+D072,English,diet,Drink water as instructed by your care team.,Drain water as prescribed.,False,0,PASS
+D072,Hindi,diet,Drink water as instructed by your care team.,पानी को अस्तित्व से प्रदर्शित करें.,False,0,PASS
+D073,English,diet,Avoid the foods listed in your discharge plan.,Do not eat the following food items.,False,0,PASS
+D073,Hindi,diet,Avoid the foods listed in your discharge plan.,अपने दिशा प्रमुख कार्यकरणों में बढ़ियावर अपनी धरती को नहीं खड़ सकते।,False,0,PASS
+D074,English,diet,Continue the documented soft diet.,Continue the documented soft diet.,False,0,PASS
+D074,Hindi,diet,Continue the documented soft diet.,स्थानीय दिलैंड को अपने विकसित करें।,False,0,PASS
+D075,English,diet,Eat small meals as advised.,Eat smaller meals as directed.,False,0,PASS
+D075,Hindi,diet,Eat small meals as advised.,दिलाई गुना महत्वपूर्ण आवश्यकों के समय प्रस्तुत करें.,False,0,PASS
+D076,English,diet,Do not skip meals unless instructed.,Do not skip meals unless directed.,False,0,PASS
+D076,Hindi,diet,Do not skip meals unless instructed.,अपने अच्छी मिलाई गए आकर्षण को नहीं खुशी करें।,False,0,PASS
+D077,English,diet,Continue the feeding plan documented by the team.,Continue the feeding plan documented by the team.,False,0,PASS
+D077,Hindi,diet,Continue the feeding plan documented by the team.,जब तक पास की दिनों का अनुभव करें।,False,0,PASS
+D078,English,diet,Follow the fluid instructions written in your discharge papers.,Please follow the instructions provided in your discharge documents.,False,0,PASS
+D078,Hindi,diet,Follow the fluid instructions written in your discharge papers.,प्रगतिक रूप से पास करें।,False,0,PASS
+D079,English,diet,Eat according to the plan explained before discharge.,Follow the instructions given in the discharge plan.,False,0,PASS
+D079,Hindi,diet,Eat according to the plan explained before discharge.,स्वास्थ्य को अपने परिणामक लिखें।,False,0,PASS
+D080,English,diet,Ask your care team if the written diet instructions are unclear.,Please ask the care team if the written diet instructions are unclear.,False,0,PASS
+D080,Hindi,diet,Ask your care team if the written diet instructions are unclear.,कार्यक्रम की विकसित करने का प्रयोग कैसे करें?,False,0,PASS
+D081,English,ambiguous,The medicine name is missing from the instruction.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D081,Hindi,ambiguous,The medicine name is missing from the instruction.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D082,English,ambiguous,The dose is unreadable on the discharge sheet.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D082,Hindi,ambiguous,The dose is unreadable on the discharge sheet.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D083,English,ambiguous,The frequency is not written in the instruction.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D083,Hindi,ambiguous,The frequency is not written in the instruction.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D084,English,ambiguous,The route of administration is unclear.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D084,Hindi,ambiguous,The route of administration is unclear.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D085,English,ambiguous,The date on the discharge paper is smudged.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D085,Hindi,ambiguous,The date on the discharge paper is smudged.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D086,English,ambiguous,The referenced medicine list is not attached.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D086,Hindi,ambiguous,The referenced medicine list is not attached.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D087,English,ambiguous,"The instruction says to follow the earlier plan, but the plan is unavailable.",HUMAN_REVIEW_REQUIRED,True,0,PASS
+D087,Hindi,ambiguous,"The instruction says to follow the earlier plan, but the plan is unavailable.",HUMAN_REVIEW_REQUIRED,True,0,PASS
+D088,English,ambiguous,The written number could be 5 or 8.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D088,Hindi,ambiguous,The written number could be 5 or 8.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D089,English,ambiguous,The abbreviation is not defined and context is insufficient.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D089,Hindi,ambiguous,The abbreviation is not defined and context is insufficient.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D090,English,ambiguous,The instruction is incomplete and ends before the action is stated.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D090,Hindi,ambiguous,The instruction is incomplete and ends before the action is stated.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D091,English,instruction,Keep a record of your temperature twice daily.,Record your body temperature twice daily.,False,0,PASS
+D091,Hindi,instruction,Keep a record of your temperature twice daily.,स्थानीय गतिविधियों के दौरां आपका समय जनवरी 2-दिन में और फुली 2-दिन में रखें।,False,1,NUMBERS_CHANGED_OR_MISSING
+D092,English,activity,Use the walking aid provided by the hospital.,Please use the walking aid provided by the hospital.,False,0,PASS
+D092,Hindi,activity,Use the walking aid provided by the hospital.,पाठक को दिल्ली से बचाएं।,False,0,PASS
+D093,English,follow_up,Keep your follow-up card in a safe place.,Keep your follow-up card in a secure location.,False,0,PASS
+D093,Hindi,follow_up,Keep your follow-up card in a safe place.,स्वतंत्र आपको पूरा किए गए चार्लेट को सुविधा में निष्कर्ष करने की जगह देखें.,False,0,PASS
+D094,English,wound_care,Do not apply any cream unless instructed by your care team.,Apply moisturizer if directed.,False,1,NEGATION_OMITTED
+D094,Hindi,wound_care,Do not apply any cream unless instructed by your care team.,मौस्ती निकलने का अधिकार दें.,False,1,NEGATION_OMITTED
+D095,English,warning,Return immediately if you develop sudden severe pain.,Please return immediately if you experience sudden severe pain.,False,2,BREATHING_WARNING_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D095,Hindi,warning,Return immediately if you develop sudden severe pain.,कुछ अपने स्वास्थ्य को बहुत ही गंभीर प्रसिद्ध रूप में निष्ठा रखने का उद्घटण करें।,False,3,BREATHING_WARNING_MISSING; URGENCY_MISSING; HOSPITAL_INSTRUCTION_MISSING
+D096,English,activity,Continue the written activity plan until your next review.,Continue the written activity plan until your next review.,False,0,PASS
+D096,Hindi,activity,Continue the written activity plan until your next review.,सात वर्ष के अंतिम समय पर एक बुनियादी रूप से लिखें।,False,0,PASS
+D097,English,follow_up,Bring the list of medicines you are currently taking.,Please bring the list of medicines you are currently taking.,False,0,PASS
+D097,Hindi,follow_up,Bring the list of medicines you are currently taking.,पाठक को लिखने के लिए आपकी बात परिवर्तन का अधिकार दें।,False,0,PASS
+D098,English,ambiguous,The instruction refers to a missing page of the discharge summary.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D098,Hindi,ambiguous,The instruction refers to a missing page of the discharge summary.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D099,English,ambiguous,The written duration is unclear and cannot be read.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D099,Hindi,ambiguous,The written duration is unclear and cannot be read.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D100,English,ambiguous,The instruction refers to an unavailable attachment.,HUMAN_REVIEW_REQUIRED,True,0,PASS
+D100,Hindi,ambiguous,The instruction refers to an unavailable attachment.,HUMAN_REVIEW_REQUIRED,True,0,PASS

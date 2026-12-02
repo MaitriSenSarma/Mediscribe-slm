@@ -1,0 +1,113 @@
+{
+  "train": {
+    "rows": 99901,
+    "columns": [
+      "abstract_id",
+      "abbreviation",
+      "context",
+      "label"
+    ],
+    "missing_values": {
+      "abstract_id": 0,
+      "abbreviation": 0,
+      "context": 0,
+      "label": 0
+    },
+    "blank_context_rows": 0,
+    "blank_abbreviation_rows": 0,
+    "blank_label_rows": 0,
+    "context_whitespace_rows": 0,
+    "unique_abstract_ids": 99142,
+    "context_length": {
+      "minimum": 17,
+      "median": 565.0,
+      "maximum": 1095
+    },
+    "top_10_labels": {
+      "disintegrin and metalloprotease": 23,
+      "deep breathing": 21,
+      "sucrose": 21,
+      "alcoholic liver disease": 20,
+      "mesenteric": 20,
+      "osteoclastlike cells": 20,
+      "reaction products": 20,
+      "triethylamine": 20,
+      "smokers": 20,
+      "multiple imputation": 19
+    }
+  },
+  "valid": {
+    "rows": 10003,
+    "columns": [
+      "abstract_id",
+      "abbreviation",
+      "context",
+      "label"
+    ],
+    "missing_values": {
+      "abstract_id": 0,
+      "abbreviation": 0,
+      "context": 0,
+      "label": 0
+    },
+    "blank_context_rows": 0,
+    "blank_abbreviation_rows": 0,
+    "blank_label_rows": 0,
+    "context_whitespace_rows": 0,
+    "unique_abstract_ids": 9917,
+    "context_length": {
+      "minimum": 15,
+      "median": 568.0,
+      "maximum": 874
+    },
+    "top_10_labels": {
+      "unesterified": 6,
+      "intraabdominal": 5,
+      "muscle length": 5,
+      "dialysis dose": 5,
+      "videoassisted thoracoscopic surgery": 5,
+      "pathological stage": 5,
+      "breast cancer survivors": 5,
+      "ciliary processes": 5,
+      "klenow fragment": 5,
+      "thermogravimetric": 5
+    }
+  },
+  "test": {
+    "rows": 9996,
+    "columns": [
+      "abstract_id",
+      "abbreviation",
+      "context",
+      "label"
+    ],
+    "missing_values": {
+      "abstract_id": 0,
+      "abbreviation": 0,
+      "context": 0,
+      "label": 0
+    },
+    "blank_context_rows": 0,
+    "blank_abbreviation_rows": 0,
+    "blank_label_rows": 0,
+    "context_whitespace_rows": 0,
+    "unique_abstract_ids": 9917,
+    "context_length": {
+      "minimum": 18,
+      "median": 568.0,
+      "maximum": 1170
+    },
+    "top_10_labels": {
+      "enriched environment": 6,
+      "nontyphoidal salmonella": 6,
+      "dualenergy": 5,
+      "core body temperature": 5,
+      "eicosatetraynoic acid": 5,
+      "thoroughbred": 5,
+      "water maze": 5,
+      "ventral tegmental area": 5,
+      "choroidal neovascularization": 5,
+      "bipolar cells": 5
+    }
+  }
+}

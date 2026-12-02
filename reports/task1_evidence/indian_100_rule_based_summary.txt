@@ -1,0 +1,18 @@
+MEDISCRIBE TASK 1 - RULE-BASED EVALUATION
+
+Test set: 100 synthetic Indian abbreviation examples
+Overall exact-match accuracy: 93/100 = 93%
+Answerable cases: 80/80 = 100%
+Human-review cases correctly detected: 13/20 = 65%
+
+Review precision: 1.00
+Review recall: 0.65
+
+False positives: 0
+False negatives: 7
+
+Seven ambiguous examples were incorrectly expanded instead
+of being sent for human review.
+
+This is a software evaluation on a small synthetic test set.
+It is not clinical validation.

@@ -1,0 +1,6 @@
+metric,value
+English exact match (%),1.16
+Hindi exact match (%),0.0
+Hindi mean words per output,8.15
+Review flag precision,1.0
+Review flag recall,1.0

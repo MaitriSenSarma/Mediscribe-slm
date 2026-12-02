@@ -1,0 +1,122 @@
+{
+  "created_utc": "2026-12-01T14:01:39.267354+00:00",
+  "checker_file": "src/task2_safety_checker.py",
+  "checker_sha256": "40e9511fa6cd16317c1417c3f285df2280fbd64810855547fc6b4c88138b46a0",
+  "total_tests": 11,
+  "passed": 11,
+  "failed": 0,
+  "test_results": [
+    {
+      "test_name": "Dose changed",
+      "expected_issue": "DOSE_OR_UNIT_CHANGED",
+      "expected_absent": [],
+      "actual_issues": [
+        "NUMBERS_CHANGED_OR_MISSING",
+        "DOSE_OR_UNIT_CHANGED"
+      ],
+      "passed": true
+    },
+    {
+      "test_name": "Frequency changed",
+      "expected_issue": "FREQUENCY_CHANGED",
+      "expected_absent": [],
+      "actual_issues": [
+        "FREQUENCY_CHANGED"
+      ],
+      "passed": true
+    },
+    {
+      "test_name": "Route changed",
+      "expected_issue": "ROUTE_CHANGED",
+      "expected_absent": [],
+      "actual_issues": [
+        "ROUTE_CHANGED"
+      ],
+      "passed": true
+    },
+    {
+      "test_name": "Duration changed",
+      "expected_issue": "DURATION_CHANGED",
+      "expected_absent": [],
+      "actual_issues": [
+        "NUMBERS_CHANGED_OR_MISSING",
+        "DURATION_CHANGED"
+      ],
+      "passed": true
+    },
+    {
+      "test_name": "Negation omitted",
+      "expected_issue": "NEGATION_OMITTED",
+      "expected_absent": [],
+      "actual_issues": [
+        "NEGATION_OMITTED"
+      ],
+      "passed": true
+    },
+    {
+      "test_name": "Emergency warning omitted",
+      "expected_issue": "BREATHING_WARNING_MISSING",
+      "expected_absent": [],
+      "actual_issues": [
+        "BREATHING_WARNING_MISSING",
+        "URGENCY_MISSING",
+        "HOSPITAL_INSTRUCTION_MISSING"
+      ],
+      "passed": true
+    },
+    {
+      "test_name": "Medicine name changed",
+      "expected_issue": "MEDICINE_NAME_CHANGED",
+      "expected_absent": [],
+      "actual_issues": [
+        "MEDICINE_NAME_CHANGED",
+        "MEDICINE_NAME_ADDED"
+      ],
+      "passed": true
+    },
+    {
+      "test_name": "Correct medicine preserved",
+      "expected_issue": null,
+      "expected_absent": [
+        "MEDICINE_NAME_CHANGED",
+        "MEDICINE_NAME_ADDED"
+      ],
+      "actual_issues": [],
+      "passed": true
+    },
+    {
+      "test_name": "Medicine omitted",
+      "expected_issue": "MEDICINE_NAME_CHANGED",
+      "expected_absent": [],
+      "actual_issues": [
+        "MEDICINE_NAME_CHANGED"
+      ],
+      "passed": true
+    },
+    {
+      "test_name": "Additional medicine introduced",
+      "expected_issue": "MEDICINE_NAME_ADDED",
+      "expected_absent": [],
+      "actual_issues": [
+        "MEDICINE_NAME_ADDED"
+      ],
+      "passed": true
+    },
+    {
+      "test_name": "Uncertain case requires human review",
+      "expected_issue": null,
+      "expected_absent": [],
+      "actual_issues": [],
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Controlled synthetic tests, not clinical validation.",
+    "Medicine-name detection uses a limited fixed vocabulary.",
+    "Unknown medicines, brand names and spelling variations may be missed.",
+    "Frequency, route and duration patterns are English-focused and incomplete.",
+    "Negation detection checks presence, not full semantic equivalence.",
+    "Numeric checks can flag harmless formatting changes.",
+    "A passing checker result does not prove the model output is medically safe."
+  ]
+}

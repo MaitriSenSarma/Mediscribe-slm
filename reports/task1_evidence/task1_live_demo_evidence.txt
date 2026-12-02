@@ -1,0 +1,35 @@
+MEDISCRIBE - TASK 1 LIVE DEMO EVIDENCE
+
+Task: Clinical abbreviation resolution
+Method: Context-based rule matching
+Source: src/task1_abbreviation.py
+
+TEST 1
+Input: Medication frequency: Take the prescribed medicine OD.
+Abbreviation: OD
+Expected: once daily
+Actual: once daily
+Result: PASS
+
+TEST 2
+Input: The patient record mentions OD.
+Abbreviation: OD
+Expected: REVIEW_REQUIRED
+Actual: REVIEW_REQUIRED
+Result: PASS
+
+TEST 3
+Input: Ophthalmology examination of the right eye: OD.
+Abbreviation: OD
+Expected: right eye
+Actual: right eye
+Result: PASS
+
+Summary:
+3 selected software tests executed.
+3 behaved as expected.
+
+Limitation:
+These selected tests do not establish accuracy on the complete
+100-example test set or clinical safety. The rules use keywords
+and require qualified healthcare professional review.

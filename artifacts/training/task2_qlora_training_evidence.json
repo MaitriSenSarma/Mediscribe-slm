@@ -1,0 +1,24 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "method": "QLoRA 4-bit NF4 + LoRA",
+    "task": "Task 2 discharge instruction simplification",
+    "training_examples": 100,
+    "validation_examples": 20,
+    "epochs": 1,
+    "batch_size": 1,
+    "gradient_accumulation": 4,
+    "learning_rate": 0.0001,
+    "max_sequence_length": 768,
+    "training_history": [
+        {
+            "epoch": 1,
+            "train_loss": 0.4912136251851916,
+            "validation_loss": 0.4239792868960649,
+            "optimizer_steps": 25
+        }
+    ],
+    "elapsed_minutes": 1.33,
+    "adapter_saved": true,
+    "adapter_path": "/content/drive/MyDrive/mediscribe-slm/models/task2/qwen2.5-1.5b-qlora-adapter",
+    "clinical_validation": false
+}

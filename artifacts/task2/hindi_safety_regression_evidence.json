@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-01",
+  "test_type": "hindi_safety_regression",
+  "total_tests": 7,
+  "passed": 7,
+  "failed": 0,
+  "results": [
+    {
+      "test": "Dose changed",
+      "expected_issue": "DOSE_OR_UNIT_CHANGED",
+      "actual_issues": [
+        "NUMBERS_CHANGED_OR_MISSING",
+        "DOSE_OR_UNIT_CHANGED"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Negation omitted",
+      "expected_issue": "NEGATION_OMITTED",
+      "actual_issues": [
+        "NEGATION_OMITTED"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Emergency warning omitted",
+      "expected_issue": "BREATHING_WARNING_MISSING",
+      "actual_issues": [
+        "BREATHING_WARNING_MISSING",
+        "URGENCY_MISSING",
+        "HOSPITAL_INSTRUCTION_MISSING"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Emergency warning preserved",
+      "expected_issue": null,
+      "actual_issues": [],
+      "passed": true
+    },
+    {
+      "test": "Frequency changed",
+      "expected_issue": "FREQUENCY_CHANGED",
+      "actual_issues": [
+        "FREQUENCY_CHANGED"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Route changed",
+      "expected_issue": "ROUTE_CHANGED",
+      "actual_issues": [
+        "ROUTE_CHANGED"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Duration changed",
+      "expected_issue": "DURATION_CHANGED",
+      "actual_issues": [
+        "NUMBERS_CHANGED_OR_MISSING",
+        "DURATION_CHANGED"
+      ],
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Tests cover selected synthetic Hindi phrases only.",
+    "They do not establish general Hindi semantic understanding.",
+    "Bilingual equivalence and paraphrase handling require further testing.",
+    "The checker is not clinically validated."
+  ]
+}

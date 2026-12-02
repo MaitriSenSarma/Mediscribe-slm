@@ -1,0 +1,18 @@
+{
+  "check_name": "Qwen2.5 pretraining contamination assessment",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "dataset": "MeDAL",
+  "project_checks": {
+    "abstract_id_overlap_between_splits": 0,
+    "exact_duplicate_candidates_across_splits": 0,
+    "near_duplicate_candidates_across_splits_at_0.90": 0
+  },
+  "external_pretraining_corpus_access": false,
+  "model_provider_disclosure": "The Qwen2.5 technical report describes n-gram matching to reduce contamination in its own evaluation datasets. It does not confirm whether this project's MeDAL examples were present in the pretraining corpus.",
+  "result": "NOT VERIFIABLE",
+  "limitations": [
+    "The complete Qwen2.5 pretraining corpus is not available for inspection.",
+    "No direct MeDAL-to-pretraining-corpus comparison was possible.",
+    "Zero overlap between project splits does not prove zero pretraining contamination."
+  ]
+}

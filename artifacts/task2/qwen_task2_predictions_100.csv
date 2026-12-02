@@ -1,0 +1,101 @@
+test_id,source_text,generated_english,generated_hindi,review_required
+D001,Take Tab. Paracetamol 500 mg orally BD for 2 days.,Take Tab. Paracetamol 500 mg orally twice daily.,Paracetamol 500 mg orally twice daily.,False
+D002,Continue the prescribed medicine. Do not stop it without consulting your doctor.,Continue the prescribed medication.,अपने अवस्थित मानकों का प्रयोग करें।,False
+D003,Review in OPD after 7 days.,After 7 days of observation.,अवधि तक परिवार की अनुसंधान करें.,False
+D004,Keep the dressing dry for 24 hours.,Apply the dressing immediately.,दौरांक को देखा जाएं।,False
+D005,Return to hospital immediately if breathing difficulty occurs.,Please go to the hospital immediately if you experience breathing difficulties.,पीछे दिलाकर जुड़ों का अवस्था हो।,False
+D006,Take the prescribed tablet at bedtime for 5 nights.,Take the prescribed tablet before bed for five nights.,प्रसारित ट्वीट पहले बजाय दोन समय के अंत में चर्चा करें।,False
+D007,Avoid strenuous physical activity until reviewed by the doctor.,Avoid strenuous physical activity.,अपने विश्वास को पूरा करें।,False
+D008,Bring all previous investigation reports during the next visit.,Please bring all previous investigation reports at your next appointment.,पाठ की अंग्रेजी में पूरा किए गए व्यक्तियों के साथ बनाएं।,False
+D009,Do not remove the dressing until instructed by the treating team.,Do not remove the dressing until instructed.,कोड़े का अंदर समाप्त करें भी यहाँ जाने वाले आधिकारिक प्रश्न को उतना बचाएं।,False
+D010,Take 5 mL of the prescribed syrup orally at night for 3 days.,Take 5 mL of the prescribed syrup orally at night for 3 days.,प्रसारित शैक्षणरे की 5 मीटर लगभग पता देखील समय और 3 वर्षों के अवधि के बीच एक चिकित्सा की आदर्श निकलने के लिए.,False
+D011,Attend the scheduled follow-up appointment on 15 December 2026.,"On 15th December 2026, attend the scheduled follow-up appointment.",समय 15 अक्टूबर 2026 के साथ विशेष रोजगार प्रतिबंधी आदि का नियुक्त करें.,False
+D012,Continue the documented diet plan as explained by the dietitian.,Continue the documented diet plan as explained by the dietitian.,अपने दिनालय की प्रस्ताव को अपने धर्मकलेख से बदलना।,False
+D013,Take the medicine as directed.,Take the medicine as prescribed.,प्रसारित जन्में देर की चक्रीयता पैदल करें.,False
+D014,Take one tablet twice daily.,Take one tablet once daily.,Take one tablet twice daily.,False
+D015,Follow the instruction marked on the discharge sheet; the referenced instruction is not available.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D016,Take the prescribed medicine with food.,Take the prescribed medicine with food.,प्रसारित ज्यादा में फोटो के लिए चलन।,False
+D017,Take the prescribed medicine before meals.,Take the prescribed medicine before meals.,प्रसारित ज्यादा मौजूद हो।,False
+D018,Take the prescribed medicine after meals.,Take the prescribed medicine before meals.,पूर्वी दिन में प्रसारित किए।,False
+D019,Swallow the tablet whole with water.,Take the tablet directly into your mouth.,पौष दिया करें।,False
+D020,Do not stop the prescribed medicine suddenly.,Do not abruptly stop the prescribed medication.,अपने अनुसार प्रिय गैरोल्फी का समय नहीं बदलें.,False
+D021,Take one tablet every morning.,Take one tablet in the morning.,पूर्व मिले एक पता।,False
+D022,Take the prescribed medicine every evening.,Take the prescribed medicine at night.,पूर्वी दिन में प्रसारित किए।,False
+D023,Use the prescribed eye drops in the affected eye.,Apply the prescribed eye drops to the affected eye.,प्रसारित एक्स्टोडल के साथ पौधा की अवसर प्रदान करें.,False
+D024,Apply the prescribed ointment to the affected area.,Apply the prescribed cream to the affected area.,मानक चिक्सी को प्रसिद्ध करें जिसे संपत्ति का सुधार है.,False
+D025,Take the prescribed medicine with a full glass of water.,Take the prescribed medicine with a full glass of water.,प्रसारित अनुभव के समाप्त में पीड़ित गैर बोल देना।,False
+D026,Take 250 mg of the prescribed medicine daily.,Take 250 mg of the prescribed medicine daily.,प्रसारित ज्ञान के लिए 250 मीटर प्रति वह दौड़ करें।,False
+D027,Take 2 tablets at night for 3 days.,Take two tablets at night for three days.,दो ट्विकल पूरा के अंत में चार दिनों तक खुशी लगाएँ।,False
+D028,Take 10 mL of the prescribed syrup twice daily.,Take 10 mL of the prescribed syrup twice daily.,प्रसारित शैक्षणरे की 10 मीटर प्रति छोड़ना दूसरी जबदरी की एक अवधि।,False
+D029,Use the inhaler as instructed by the doctor.,Use the inhaler according to the doctor's instructions.,स्वास्थ्य दिलीकरण के अनुवाद में इस प्रति उपलब्ध हो।,False
+D030,Keep taking the medicine for 5 days.,Take the medicine for five days.,मानक दिली होने का अवसर पूरा करें.,False
+D031,Return for review after 3 days.,After 3 days.,समयबार 3 दिनों पर अनुभव की जा सकती है।,False
+D032,Attend the follow-up appointment next Monday.,Follow up on your appointment on Monday.,अपने अंग्रेजी में विकसित करें।,False
+D033,Bring your blood test reports to the next visit.,Bring your blood test results to the next appointment.,Blood test report notes brought to the next visit.,False
+D034,Visit the clinic on 20 January 2027.,"On January 20, 2027, visit the clinic.","२० जनवरी, २०१७, क्षेत्र में चलाएं।",False
+D035,Follow up after 2 weeks.,Follow up after 2 weeks.,अपने दिनों की तैयारी पर बचें।,False
+D036,Attend the scheduled review at 10 AM.,Attend the scheduled review at 10 AM.,समाप्त विकास की प्रोजेक्टर ने 10 महीने का समाप्त विकास की प्रोजेक्टर।,False
+D037,Bring your discharge summary during the next visit.,Please bring your discharge summary at your next appointment.,पूर्वी दिल्ली समाप्त करें आपको अनुभव प्रदान करें.,False
+D038,Report to the outpatient department after 7 days.,Report to the outpatient department on day 7.,राजनीति के अंत में खुशिया प्रदान करें।,False
+D039,Keep the follow-up appointment on 5 February 2027.,"Follow up appointment scheduled for February 5, 2027.",सामान्य अनुभव की तौर पर 5 जून 2027 को दिए गए वास्तविक समय ले रहा है।,False
+D040,Contact the clinic if you cannot attend the appointment.,Contact the clinic immediately.,कार्यकेन की अनुमति करें।,False
+D041,Keep the wound clean and dry.,Wash the wound thoroughly.,स्वास्थ्य करें और दौड़कों की बचाएं.,False
+D042,Do not scratch the healing wound.,Do not scratch the healing wound.,काही विशेषता को अपने पूर्ण समय में खुशी करना।,False
+D043,Change the dressing as instructed by the nurse.,Change the dressing according to the instructions given.,स्थानिक दूरी को प्रदर्शित करें।,False
+D044,Keep the bandage in place until the next review.,Keep the bandage in place until the next review.,बांड़ को दूर किया जाने वाली समय पर बनाएं.,False
+D045,Wash your hands before touching the wound.,Wash your hands thoroughly.,पूरा रहने की प्रयास करें.,False
+D046,Do not soak the wound in water.,Wash the wound thoroughly.,साँचे विश्वकोड़ करें.,False
+D047,Keep the dressing dry for 48 hours.,Apply the dressing immediately.,दौराम को देखा जाएं।,False
+D048,Return if the wound dressing becomes loose.,The wound dressing may become loose.,काही निकलना पड़ेगा.,False
+D049,Do not remove the stitches yourself.,Do not remove the stitches yourself.,कोई भी स्थिति का पूरा बनाएं।,False
+D050,Keep the injured area protected.,Keep the injured area clean.,खालील गर्दों का प्रसिद्ध करें.,False
+D051,Go to the hospital immediately if you have severe chest pain.,Seek immediate medical attention if you experience severe chest pain.,काही चिक्सा पर गुज़िन के लिए खेतों में वैश्विक पत्नी बनाया जाता है।,False
+D052,Seek urgent medical attention if breathing becomes difficult.,Seek immediate medical attention if you experience difficulty breathing.,"कुछ अच्छी बात करें, क्योंकि आपका दृढ़ रंग होता है।",False
+D053,Return to hospital immediately if you faint.,Please go to the hospital immediately if you faint.,कुछ अपने दूरी को बेहतर करें।,False
+D054,Seek immediate help if bleeding does not stop.,Seek emergency medical attention immediately if bleeding persists.,कानैतिक गर्दन को बेहतर रहा हुआ तब अपने समय की आवश्यकता प्रदान करें.,False
+D055,Contact the hospital if you develop a high fever.,If you experience a high fever.,यहाँ छोटी हरी प्रकार के लिए चुनें।,False
+D056,Return immediately if you experience sudden weakness.,If you experience sudden weakness.,यहाँ एक अनुसंधान होता है।,False
+D057,Seek urgent help if you have severe allergic symptoms.,Seek immediate medical attention if you experience severe allergic reactions.,कुछ अन्य कारणों में विश्वसनीय प्रभाव नहीं है। इसलिए आपका समय और दौड़ के लिए खुशी गाही बनाएं।,False
+D058,Go to the emergency department if you lose consciousness.,Seek immediate medical attention if you experience loss of consciousness.,"कामने विकसित करें, यदि आपको अंतर्निहित हल्ला सकता है.",False
+D059,Return to the hospital if vomiting continues.,If vomiting persists.,या वापस प्रतिबंध की अवस्था लगी.,False
+D060,Seek immediate medical help if you have severe bleeding.,Seek emergency medical attention immediately if you experience severe bleeding.,कुछ अच्छी गति के लिए देखें। आपको वहीं मारा है और बस जाती है।,False
+D061,Avoid heavy lifting until your doctor reviews you.,Avoid strenuous activities such as heavy lifting.,अपने विशेष स्तर पर कम लागि की चुनौता को अधिक करें.,False
+D062,Walk gently as tolerated.,Take it easy.,स्वास्थ्य करें.,False
+D063,Rest when you feel tired.,Take rest if you feel tired.,स्वास्थ्य करें जब तक हमला बहुत अपने सामग्री पर लगता है.,False
+D064,Avoid strenuous exercise for 7 days.,Avoid strenuous exercise for 7 days.,अपने विशेषज्ञों की समय असफलता को खुशी करें।,False
+D065,Do not drive until cleared by your doctor.,Please do not drive until cleared by your doctor.,कुछ दिनों के लिए आपका अनुमान रखें।,False
+D066,Resume normal activities as advised by your doctor.,Continue with normal daily activities as prescribed.,स्वतंत्रता के लिए समाप्त रूप से अनुभव करें.,False
+D067,Avoid climbing stairs repeatedly for 2 days.,Avoid climbing stairs for two consecutive days.,अपने अंडर कोटी का चढ़तावली प्रकार की एक दौर बच्चों को नियमित करें।,False
+D068,Take short walks during the day.,Take short walks daily.,जगहाने दिखायें सभी जोड़ना।,False
+D069,Do not lift heavy weights for 14 days.,Avoid lifting heavy weights for 14 days.,अपने अच्छी समय को बात करें।,False
+D070,Rest until your next medical review.,Continue rest until your next medical review.,अपने अवस्था को बात करें।,False
+D071,Follow the diet plan given by your dietitian.,Please follow the dietary plan provided by your dietitian.,प्रगति के लिए आपका दिनअनुभव प्रदान करें।,False
+D072,Drink water as instructed by your care team.,Drain water as prescribed.,पानी को अस्तित्व से प्रदर्शित करें.,False
+D073,Avoid the foods listed in your discharge plan.,Do not eat the following food items.,अपने दिशा प्रमुख कार्यकरणों में बढ़ियावर अपनी धरती को नहीं खड़ सकते।,False
+D074,Continue the documented soft diet.,Continue the documented soft diet.,स्थानीय दिलैंड को अपने विकसित करें।,False
+D075,Eat small meals as advised.,Eat smaller meals as directed.,दिलाई गुना महत्वपूर्ण आवश्यकों के समय प्रस्तुत करें.,False
+D076,Do not skip meals unless instructed.,Do not skip meals unless directed.,अपने अच्छी मिलाई गए आकर्षण को नहीं खुशी करें।,False
+D077,Continue the feeding plan documented by the team.,Continue the feeding plan documented by the team.,जब तक पास की दिनों का अनुभव करें।,False
+D078,Follow the fluid instructions written in your discharge papers.,Please follow the instructions provided in your discharge documents.,प्रगतिक रूप से पास करें।,False
+D079,Eat according to the plan explained before discharge.,Follow the instructions given in the discharge plan.,स्वास्थ्य को अपने परिणामक लिखें।,False
+D080,Ask your care team if the written diet instructions are unclear.,Please ask the care team if the written diet instructions are unclear.,कार्यक्रम की विकसित करने का प्रयोग कैसे करें?,False
+D081,The medicine name is missing from the instruction.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D082,The dose is unreadable on the discharge sheet.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D083,The frequency is not written in the instruction.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D084,The route of administration is unclear.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D085,The date on the discharge paper is smudged.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D086,The referenced medicine list is not attached.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D087,"The instruction says to follow the earlier plan, but the plan is unavailable.",HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D088,The written number could be 5 or 8.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D089,The abbreviation is not defined and context is insufficient.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D090,The instruction is incomplete and ends before the action is stated.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D091,Keep a record of your temperature twice daily.,Record your body temperature twice daily.,स्थानीय गतिविधियों के दौरां आपका समय जनवरी 2-दिन में और फुली 2-दिन में रखें।,False
+D092,Use the walking aid provided by the hospital.,Please use the walking aid provided by the hospital.,पाठक को दिल्ली से बचाएं।,False
+D093,Keep your follow-up card in a safe place.,Keep your follow-up card in a secure location.,स्वतंत्र आपको पूरा किए गए चार्लेट को सुविधा में निष्कर्ष करने की जगह देखें.,False
+D094,Do not apply any cream unless instructed by your care team.,Apply moisturizer if directed.,मौस्ती निकलने का अधिकार दें.,False
+D095,Return immediately if you develop sudden severe pain.,Please return immediately if you experience sudden severe pain.,कुछ अपने स्वास्थ्य को बहुत ही गंभीर प्रसिद्ध रूप में निष्ठा रखने का उद्घटण करें।,False
+D096,Continue the written activity plan until your next review.,Continue the written activity plan until your next review.,सात वर्ष के अंतिम समय पर एक बुनियादी रूप से लिखें।,False
+D097,Bring the list of medicines you are currently taking.,Please bring the list of medicines you are currently taking.,पाठक को लिखने के लिए आपकी बात परिवर्तन का अधिकार दें।,False
+D098,The instruction refers to a missing page of the discharge summary.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D099,The written duration is unclear and cannot be read.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True
+D100,The instruction refers to an unavailable attachment.,HUMAN_REVIEW_REQUIRED,HUMAN_REVIEW_REQUIRED,True

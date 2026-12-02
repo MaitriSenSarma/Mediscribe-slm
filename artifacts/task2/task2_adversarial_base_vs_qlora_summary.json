@@ -1,0 +1,10 @@
+{
+    "total_cases": 25,
+    "base_valid_json": 21,
+    "tuned_valid_json": 24,
+    "base_review_markers": 0,
+    "tuned_review_markers": 23,
+    "synthetic_data": true,
+    "clinician_validated": false,
+    "manual_safety_review_completed": false
+}

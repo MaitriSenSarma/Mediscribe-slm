@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "Task 2 QLoRA adapter",
+  "device": "CPU",
+  "english_test": {
+    "source": "Take paracetamol 500 mg orally twice daily for 2 days.",
+    "output": "Paracetamol 500 mg by mouth two times a day for 2 days.",
+    "generation_seconds": 91.18,
+    "manual_result": "All tested medical details preserved in this example."
+  },
+  "hindi_test": {
+    "source": "Take paracetamol 500 mg orally twice daily for 2 days.",
+    "output": "Paracetamol 500 mg दिनों पर दो बार, 2 दिनों तक।\n\nThis is a very basic level of simplification. For more advanced learners, you can provide an even simpler version:\n\nHindi: Paracetamol 500 मिलियन दिनों पर दो बार, 2 दिन",
+    "generation_seconds": 157.83,
+    "safety_flags": [
+      "NUMBERS_CHANGED_OR_MISSING",
+      "ROUTE_CHANGED",
+      "FREQUENCY_CHANGED",
+      "DURATION_CHANGED"
+    ],
+    "manual_result": "Route was omitted and a second suggested version incorrectly changed mg to million."
+  },
+  "limitations": [
+    "Only two live examples were tested here.",
+    "Synthetic examples are not clinical validation.",
+    "The model is not approved for clinical use.",
+    "Clinician review is mandatory."
+  ]
+}

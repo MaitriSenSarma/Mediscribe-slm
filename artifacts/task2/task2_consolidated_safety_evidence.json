@@ -1,0 +1,71 @@
+{
+  "evaluation_name": "Task 2 Safety Evaluation",
+  "date": "2026-12-01",
+  "test_set_size": 100,
+  "outputs_evaluated": 200,
+  "automated_checker": {
+    "English_flagged_outputs": 23,
+    "Hindi_flagged_outputs": 39,
+    "English_total": 100,
+    "Hindi_total": 100,
+    "issue_breakdown_by_language": "task2_safety_issue_language_breakdown.csv",
+    "interpretation": "Automated flags are heuristic warnings, not confirmed clinical errors."
+  },
+  "project_team_review": {
+    "evaluation": "Task 2 project-team review",
+    "total_rows": 200,
+    "reviewed_rows": 200,
+    "pending_rows": 0,
+    "review_type": "Project-team assessment assisted by ChatGPT",
+    "clinician_validated": false,
+    "metrics": {
+      "factual_consistency_pass": {
+        "pass": 85,
+        "fail": 115,
+        "pass_rate_percent": 42.5
+      },
+      "omission_pass": {
+        "pass": 78,
+        "fail": 122,
+        "pass_rate_percent": 39.0
+      },
+      "language_quality_pass": {
+        "pass": 110,
+        "fail": 90,
+        "pass_rate_percent": 55.0
+      }
+    },
+    "language_metrics": {
+      "English": {
+        "rows": 100,
+        "factual_consistency_pass": 68,
+        "omission_pass": 62,
+        "language_quality_pass": 95
+      },
+      "Hindi": {
+        "rows": 100,
+        "factual_consistency_pass": 17,
+        "omission_pass": 16,
+        "language_quality_pass": 15
+      }
+    },
+    "limitations": [
+      "Synthetic test data",
+      "Not independently clinician validated",
+      "Project-team assessments are not clinical safety certification"
+    ]
+  },
+  "key_findings": [
+    "Hindi output quality is substantially weaker than English.",
+    "Medication details and negations may be omitted or changed.",
+    "Warnings and urgent hospital instructions may be lost.",
+    "Human review remains essential."
+  ],
+  "limitations": [
+    "Synthetic test data",
+    "No independent clinician validation",
+    "Automated checks may produce false positives and false negatives",
+    "Project-team review was ChatGPT-assisted",
+    "No clinical safety certification"
+  ]
+}
